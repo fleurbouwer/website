@@ -1,8 +1,8 @@
 {% extends "base.html" %}{% import "macros.html" as m with context %}
-{% block hero %}<section class="wrap page-hero"><a class="label" style="color:var(--amber)" href="{{ u('research/') }}">Projects</a><h1>{{ pr.title }}</h1><p class="lead">{{ pr.short }}</p></section>{% endblock %}
+{% block hero %}<section class="wrap page-hero"><a class="label" style="color:var(--amber)" href="{{ u('research/') }}">Projects</a><h1>{{ pr.title }}</h1></section>{% endblock %}
 {% block main %}
 <section class="section"><div class="wrap two-col">
-<div class="main prose">{% for para in pr.paragraphs %}<p>{{ para }}</p>{% endfor %}</div>
+<div class="main prose">{% for para in pr.paragraphs %}<p>{{ para|mdlinks }}</p>{% endfor %}</div>
 <div class="side" style="display:flex;flex-direction:column;gap:36px">
 <div><h3 style="margin-bottom:16px">People</h3><div class="people">
 {% for p in pr.people %}<div class="person">{{ m.avatar(p, u) }}<div><div class="name">{{ p.name }}</div><div class="role">{{ p.role }}{% if p.alumnus %}, alumnus{% endif %}</div></div></div>{% endfor %}

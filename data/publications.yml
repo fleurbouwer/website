@@ -88,7 +88,7 @@
   details: "149, 105153"
   doi: "10.1016/j.neubiorev.2023.105153"
   type: review
-  projects: [connection, learning]
+  projects: [connection]
 
 - year: 2023
   authors: "Bouwer, F. L., Fahrenfort, J. J., Millard, S. K., Kloosterman, N. A., & Slagter, H. A."
@@ -120,7 +120,7 @@
   details: "4(1), 49"
   doi: "10.5334/joc.170"
   type: article
-  projects: [rhythm]
+  projects: []
 
 - year: 2021
   authors: "Bouwer, F. L., Nityananda, V., Rouse, A. A., & ten Cate, C."
@@ -169,7 +169,7 @@
   details: "13(1), e0190322"
   doi: "10.1371/journal.pone.0190322"
   type: article
-  projects: [rhythm, learning]
+  projects: [rhythm]
 
 - year: 2018
   authors: "Roncaglia-Denissen, M. P., Bouwer, F. L., & Honing, H."
@@ -178,7 +178,7 @@
   details: "9"
   doi: "10.3389/fpsyg.2018.00038"
   type: article
-  projects: [learning]
+  projects: []
 
 - year: 2016
   authors: "Bouwer, F. L., Werner, C. M., Knetemann, M., & Honing, H."

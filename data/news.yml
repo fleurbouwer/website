@@ -1,14 +1,15 @@
 # News, media and outreach, newest first.
 # kind: book | paper | grant | talk | lab | music   -> shown on the News page
-#       media | outreach                          -> shown on the Outreach page (Media and appearances)
+#       media | outreach                          -> shown on the Media page
 # date: YYYY-MM-DD, or YYYY-MM / YYYY when the exact day is unknown (shown as month or year).
-# text: one or two sentences shown in lists. body: optional longer story; gives the item its own page (news/<slug>/ or outreach/<slug>/).
+# slug: the item's own page (news/<slug>/ or media/<slug>/); every item has one.
+# text: one or two sentences shown in lists. body: optional longer story for the item's page (otherwise text is used).
 # link + link_label: main link (paper, article, video). more_links: extra links.
 # image / audio: files in static/news/. sounds: list of {label, file} sound examples shown on the item's page. lang: nl for Dutch items. project: id from projects.yml.
 # For media and outreach items: medium (video | audio | print | event), outlet (shown on the tile),
 #   youtube (video id: the clip plays on the tile), thumb (still image in static/news/ for the tile).
 # pinned: true keeps an item at the top of the home page and the news page.
-# old_slug: address of the post on the old WordPress site (forwards to the news page).
+# old_slug: address of the post on the old WordPress site, if different from slug (forwards to the new page).
 
 - date: '2026-11-12'
   kind: book
@@ -16,30 +17,35 @@
   title: My book What Is Music For? comes out in March 2027
   text: Why do we love music so much, when it is just vibrating air? In this short book for everyone, part of the What Is It For? series by Bristol University Press, I explain what science tells us about music and the brain, and debunk a few myths along the way. It can be pre-ordered now.
   link: https://bristoluniversitypress.co.uk/trade/what-is-music-for
+  slug: my-book-what-is-music-for-comes-out-in-march-2027
 - date: '2026'
   kind: paper
   title: 'New paper in Journal of Alzheimer’s Disease: singing versus conversation in dementia'
   text: Led by Dewi Boessen and Marijn Hendricksen, our pilot study in a nursing home compared singing sessions with conversation sessions, to separate the effect of music from that of company and attention.
   link: https://doi.org/10.1177/13872877261485601
   project: health
+  slug: new-paper-in-journal-of-alzheimers-disease-singing-versus-conversation
 - date: '2026'
   kind: paper
   title: 'Music Ensemble: an open dataset on musicians and nonmusicians'
   text: The ManyMusicians network shares its data on musicianship, cognition and personality from labs around the world, in Scientific Data.
   link: https://doi.org/10.1038/s41597-026-06654-0
   project: learning
+  slug: music-ensemble-an-open-dataset-on-musicians-and-nonmusicians
 - date: '2025-12-17'
   kind: grant
   title: Open Science NL funds our replication study on music lessons and IQ
-  text: Do music lessons really make children smarter? With Marieke Bos, we will repeat a famous 2004 study with 312 children, and look beyond IQ at attention, wellbeing and social behaviour.
+  text: Do music lessons really make children smarter? Together with Marieke Bos, we will repeat a well-known study on music lessons and IQ, funded by Open Science NL.
   link: https://www.openscience.nl/en/news/27-studies-re-examined
   project: learning
+  slug: open-science-nl-funds-our-replication-study-on-music-lessons-and-iq
 - date: 2025-12
   kind: paper
   title: 'New paper in PLOS Computational Biology: modelling rhythmic expectations'
   text: Led by Atser Damsma, experts from seven universities who disagree about how to model rhythm wrote a joint perspective, with concrete recommendations for the field.
   link: https://doi.org/10.1371/journal.pcbi.1013798
   project: rhythm
+  slug: new-paper-in-plos-computational-biology-modelling-rhythmic-expectation
 - date: '2025-11-26'
   kind: paper
   title: 'New paper in Cognition: modelling how we process rhythmic patterns'
@@ -83,6 +89,7 @@
   title: 'NEMO Kennislink: uit de maat klappen'
   text: Fleur legt uit wat er naast ritmegevoel nog meer meespeelt als je meeklapt met muziek.
   link: https://www.universiteitleiden.nl/in-de-media/2025/09/fleur-bouwer-in-de-media
+  slug: nemo-kennislink-uit-de-maat-klappen
 - date: '2024-11-26'
   kind: media
   medium: print
@@ -90,9 +97,9 @@
   title: 'NEMO blijft nieuwsgierig: waarom is mijn maatgevoel niet goed?'
   lang: nl
   text: Waarom is mijn maatgevoel niet goed? Dit was 1 van de vragen die gesteld worden op de website van NEMO en die ik mocht beantwoorden!
-  old_slug: nemo-blijf-nieuwsgierig
   link: https://blijfnieuwsgierig.nl/vragen/hoe-komt-het-dat-mijn-maatgevoel-niet-zo-goed-is/
   link_label: Lees het antwoord
+  slug: nemo-blijf-nieuwsgierig
 - date: '2024-11-26'
   kind: media
   medium: audio
@@ -100,13 +107,14 @@
   title: Waarom tellen dansers af met 5,6,7,8?
   lang: nl
   text: Bij BNN/Vara Alledaagse Vragen legt Fleur uit wat ritmegevoel te maken heeft met dansen.
-  old_slug: waarom-tellen-dansers-af-met-5678
+  slug: waarom-tellen-dansers-af-met-5678
 - date: 2024-11
   kind: grant
   title: NWO grant for Tuning in together
   text: An NWO Open Competition XS grant lets us study whether listening to music together makes people cooperate.
   link: https://www.universiteitleiden.nl/en/news/2024/11/grants-awarded-for-five-innovative-psychology-research-projects
   project: connection
+  slug: nwo-grant-for-tuning-in-together
 - date: '2024-10-04'
   kind: outreach
   medium: event
@@ -126,9 +134,9 @@
   title: Waarom lijken veel liedjes zo op elkaar?
   lang: nl
   text: Deze vraag onderzocht de Volkskrant, met hulp van Fleur.
-  old_slug: waarom-lijken-veel-liedjes-zo-op-elkaar
   link: https://www.volkskrant.nl/muziek/hits-van-adele-u2-jason-mraz-waarom-klinken-ze-allemaal-hetzelfde-omdat-de-basis-hetzelfde-is~b0dcbe3d/
   link_label: Lees het artikel
+  slug: waarom-lijken-veel-liedjes-zo-op-elkaar
 - date: '2024-07-15'
   kind: paper
   title: 'New chapter out: how to use ERPs to study beat perception'
@@ -167,15 +175,15 @@
   title: Waarom zijn Meau en Flemming zo populair bij kinderen?
   lang: nl
   text: Fleur werkte mee aan het antwoord in een artikel in de Volkskrant.
-  old_slug: waarom-zijn-meau-en-flemming-zo-populair-bij-kinderen
   link: https://www.volkskrant.nl/muziek/je-hebt-me-beschadigd-brult-de-8-jarige-vrolijk-mee-waarom-zijn-artiesten-als-meau-en-flemming-zo-populair-bij-kinderen~b7d89e92/
   link_label: Lees het artikel
+  slug: waarom-zijn-meau-en-flemming-zo-populair-bij-kinderen
 - date: '2023-06-09'
   kind: lab
   title: 'Meedoen aan onderzoek: hoe muzikaal ben jij?'
   lang: nl
   text: Weten de mensen om jou heen hoeveel je met muziek hebt? Of weet je dit van de mensen om jou heen? Wij onderzoeken of iemand voor een ander kan inschatten hoeveel betekenis diegene aan muziek geeft. Dit kan bijvoorbeeld belangrijk zijn bij muziektherapie.
-  old_slug: participate-in-research-how-musical-are-you-dutch-only
+  slug: participate-in-research-how-musical-are-you-dutch-only
 - date: '2022-11-30'
   kind: outreach
   medium: event
@@ -198,18 +206,18 @@
   outlet: Atlas, NPO 2
   title: Item on Amsterdam Dance Event in Atlas TV
   text: On the occasion of the Amsterdam Dance Event, I was asked to explain a few things about dancing and your sense of rhythm on Atlas TV (NPO2).
-  old_slug: item-on-amsterdam-dance-event-in-atlas-tv
   link: https://www.npostart.nl/VPWON_1340578
   link_label: Watch on NPO Start
+  slug: item-on-amsterdam-dance-event-in-atlas-tv
 - date: '2022-02-28'
   kind: outreach
   medium: event
   outlet: NEMO Science Museum
   title: NEMO children's lecture
   text: I had the pleasure this month to give a lecture at the science museum NEMO in Amsterdam. A room full of curious children as an audience, it does not get much better! We danced, sang, and explored the wonders of rhythm and music in the brain. I had a blast! NEMO wrote a report on this event.
-  old_slug: nemo-childrens-lecture
   link: https://www.nemosciencemuseum.nl/nl/wat-is-er-te-doen/activiteiten/kinderlezingen/heb-ik-een-goed-ritmegevoel/
   link_label: NEMO’s report (in Dutch)
+  slug: nemo-childrens-lecture
 - date: '2021-11-29'
   kind: outreach
   medium: video
@@ -217,9 +225,9 @@
   youtube: ScmD2nyH78M
   title: Lecture Universiteit van Nederland online!
   text: Last September, I had the pleasure of giving a public lecture for the Universiteit van Nederland in a sold-out Paradiso. The recording (in Dutch) is now online! With many thanks to the organisers for making this such a cool project to be part of.
-  old_slug: lecture-universiteit-van-nederland-online
   link: https://www.universiteitvannederland.nl/college/waarom-kan-jouw-partner-niet-dansen
   link_label: Watch the lecture (in Dutch)
+  slug: lecture-universiteit-van-nederland-online
 - date: '2021-11-29'
   kind: paper
   title: 'Preprint: "A silent disco: Persistent entrainment of low-frequency neural oscillations underlies beat-based, but not pattern-based temporal expectations"'
@@ -243,9 +251,9 @@
   outlet: RTL Editie NL
   title: TV item in RTL Editie NL on how musical preference fluctuates during the day
   text: 'I was asked by RTL Editie NL to give some comments on an article by Ole Heggli, Jan Stupacher, and Peter Vuust about diurnal fluctuations in music preference. Fun to do, but you have to watch carefully, I appear on screen for about 15 seconds... (NB: the video item will only be available for a limited time).'
-  old_slug: tv-item-in-editienl-on-how-musical-preference-fluctuates-during-the-day
   link: https://www.rtlnieuws.nl/editienl/artikel/5267326/every-breath-you-take-muziek-hit-police-wanneer-luisteren
   link_label: Watch the item (RTL)
+  slug: tv-item-in-editienl-on-how-musical-preference-fluctuates-during-the-day
 - date: '2021-08-27'
   kind: paper
   title: Commentary about individual differences out in Journal of Cognition
@@ -281,18 +289,18 @@
   kind: talk
   title: Symposium on sad music
   text: On June 24, after two intensive and inspiring weeks of the ABC Summer School on Musicality, I had the honour to moderate a symposium on sad music, with a keynote lecture by Prof. David Huron, to celebrate him receiving the Honorary Frijda Chair. A recording of this hybrid symposium is now online, including the keynote lecture, a discussion with Dr. Psyche Loui and Dr. Mariska Kret, and beautiful sad music played by Diamanda la Berge Dramm. You can watch the recording by clicking the link above!
-  old_slug: symposium-on-sad-music
   link: http://mcg.uva.nl/symposium
   link_label: Watch the symposium
+  slug: symposium-on-sad-music
 - date: '2021-07-06'
   kind: media
   medium: print
   outlet: de Volkskrant
   title: Why do we like music? Article in the Volkskrant
   text: 'Last Saturday, an article appeared in the Volkskrant about why we like music so much. Prof. Henkjan Honing (my PhD supervisor) comments on the possible evolutionary roots for our love for music, and I chime in with some thoughts on why our brains like music so much (spoiler: something to do with expectations!).'
-  old_slug: why-do-we-like-music-article-in-the-volkskrant
   link: https://www.volkskrant.nl/wetenschap/dit-weekend-weer-de-eerste-festivals-waarom-houden-we-zo-van-muziek-en-heeft-dat-ook-nut~baffd6ae/
   link_label: Read the article (in Dutch)
+  slug: why-do-we-like-music-article-in-the-volkskrant
 - date: '2021-05-28'
   kind: media
   medium: video
@@ -325,15 +333,15 @@
   outlet: NPO Radio 1, Focus
   title: Interview on Radio1 Focus
   text: 'It was a bit early: 2 am in Hilversum. But also very special to enter the very silent Media Park in the middle of the night, and to have time for an elaborate interview about music, science, and why I happen to always listen to Frozen songs.'
-  old_slug: interview-on-radio1-focus
+  slug: interview-on-radio1-focus
 - date: '2020-11-05'
   kind: grant
   title: Awarded NWO Veni grant
   project: rhythm
   text: Extremely happy to announce that I have been awarded an NWO Veni grant! This personal grant will allow me to continue my research into how we perceive patterns and the beat in musical rhythm for the next 4 years. You can find more information in the NWO press release.
-  old_slug: awarded-nwo-veni-grant
   link: https://www.nwo.nl/en/news/162-researchers-awarded-nwo-veni-grant-worth-250000-euros
   link_label: NWO press release
+  slug: awarded-nwo-veni-grant
 - date: '2020-06-25'
   kind: paper
   title: Paper on beat-based and memory-based expectations out in Journal of Cognitive Neuroscience
@@ -419,9 +427,9 @@
   title: Travel grant awarded by the Landelijk Netwerk Vrouwelijke Hoogleraren
   project: health
   text: I am very happy to report that I am one of 4 recipients of the Distinguished Women Scientists Fund, awarded by the Landelijk Netwerk Vrouwelijke Hoogleraren (Dutch network of women professors). The DWSF is a travel grant, and will allow me to examine rhythm perception in patients with Parkinson's disease in collaboration with Dr. Jessica Grahn. I am very excited to start this new line of research!
-  old_slug: travel-grant-awarded-by-the-landelijk-netwerk-vrouwelijke-hoogleraren
   link: https://www.lnvh.nl/a-1662/lnvh-newsletter-december-2017
   link_label: LNVH newsletter
+  slug: travel-grant-awarded-by-the-landelijk-netwerk-vrouwelijke-hoogleraren
 - date: '2017-12-01'
   kind: talk
   title: Presenting at SMART and NVP
@@ -441,18 +449,18 @@
   youtube: Af4W-tFNlEc
   title: Mini-lecture during the Mensa SlimmerIQuiz
   text: On November 15, 2017, I gave a mini-lecture for the brightest primary school student in the country during the Mensa SlimmerIQuiz finals.
-  old_slug: mini-lecture-during-the-mensa-slimmeriquiz
   link: https://www.youtube.com/watch?v=Af4W-tFNlEc
   link_label: Watch the lecture on YouTube
+  slug: mini-lecture-during-the-mensa-slimmeriquiz
 - date: '2017-11-16'
   kind: media
   medium: print
   outlet: Quest
   title: Can everyone learn to dance? Article in Quest
   text: Two journalists from popular science magazine Quest came to visit me at UvA to find out whether they are any good at hearing the beat in rhythm.
-  old_slug: can-everyone-learn-to-dance-article-in-popular-science-magazine-quest-about-beat-perception
   link: https://www.quest.nl/mens/gezondheid/a26238634/dansen-zonder-talent/
   link_label: Read the article in Quest (in Dutch)
+  slug: can-everyone-learn-to-dance-article-in-popular-science-magazine-quest-about-beat-perception
 - date: '2017-06-23'
   kind: talk
   title: 'Conference season has started: Presenting at RPPW, ICON and TRF'
@@ -466,22 +474,22 @@
   kind: lab
   title: New position as Postdoctoral Researcher & Lecturer at University of Amsterdam
   text: I am happy to announce that upon my return from maternity leave, starting January 1st, 2017, I will be working as a postdoctoral researcher and lecturer in the Cognition & Plasticity Lab, supervised by Dr. Heleen Slagter, at the Psychology Department of the University of Amsterdam. I am excited to start my new position!
-  old_slug: new-position-as-postdoctoral-researcher-lecturer-at-university-of-amsterdam
+  slug: new-position-as-postdoctoral-researcher-lecturer-at-university-of-amsterdam
 - date: '2016-09-01'
   kind: grant
   title: ABC Talent Grant
   project: rhythm
   text: I am the lucky recipient of one of two ABC Talent Grants, awarded in September 2016 by Amsterdam Brain and Cognition. The purpose of this grant (100.000 euros) is to spend one year as a postdoctoral researcher at UvA, continuing my research on rhythm and beat perception in the brain. I will be supervised by Dr. Heleen Slagter and Prof. Henkjan Honing. Dr. Slagter is an expert on predictive processing in the brain, and I am very much looking forward to working with her on connecting my research about rhythm and beat perception with general theories about predictive processing!
-  old_slug: abc-talent-grant
+  slug: abc-talent-grant
 - date: '2016-06-11'
   kind: media
   medium: audio
   outlet: VPRO Nooit Meer Slapen
   title: Interview in VPRO Nooit Meer Slapen
   text: On 10 June, the VPRO radio show Nooit Meer Slapen broadcast an interview by Botte Jellema with me and his brother, percussionist Haye Jellema.
-  old_slug: interview-in-vpro-nooit-meer-slapen
   link: https://www.nporadio1.nl/nooit-meer-slapen/onderwerpen/361106-fleur-bouwer-iedereen-heeft-een-goed-ritmegevoel
   link_label: Listen at NPO Radio 1
+  slug: interview-in-vpro-nooit-meer-slapen
 - date: '2016-06-02'
   kind: media
   medium: audio
@@ -499,9 +507,9 @@
   outlet: University of Amsterdam
   title: My dissertation on the UvA homepage
   text: Surrounding my PhD defense on June 8, 2016, my research was highlighted on the homepage of the University of Amsterdam.
-  old_slug: my-dissertation-on-the-uva-homepage
   link: http://www.uva.nl/en/news-events/news/uva-news/uva-news/uva-news/content/folder-3/2016/05/brain-picks-up-the-beat-of-music-automatically.html
   link_label: Read the UvA news item
+  slug: my-dissertation-on-the-uva-homepage
 - date: '2016-05-13'
   kind: lab
   title: 'Save the date: Workshop on beat perception and temporal prediction on June 7th 2016'
@@ -596,9 +604,9 @@
   outlet: RTL Editie NL
   title: Item about beat perception in RTL Editie NL
   text: Following the release of the Clapping Music App, which was designed by researchers from Queen Mary University in London, I was asked to appear in RTL Editie NL to talk about beat perception.
-  old_slug: item-about-beat-perception-in-rtl-editie-nl
   link: http://www.rtlnieuws.nl/editienl/klapp-eens-je-handjes
   link_label: Watch the item (RTL)
+  slug: item-about-beat-perception-in-rtl-editie-nl
 - date: '2015-07-29'
   kind: paper
   title: 'Paper out in Frontiers in Psychology: temporal attending and prediction'
@@ -652,7 +660,7 @@
   outlet: NCRV Radio 2
   title: NCRV Cappuccino!
   text: I appeared in the NCRV radio show Cappuccino to talk about music and the brain (in Dutch).
-  old_slug: nederlands-ncrv-cappuccino
+  slug: nederlands-ncrv-cappuccino
 - date: '2013-03-20'
   kind: media
   medium: print

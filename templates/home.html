@@ -1,16 +1,15 @@
 {% extends "base.html" %}{% import "macros.html" as m with context %}
 {% block hero %}
 <section class="wrap hero">
-{{ m.beats(48) }}
 <div class="hero-row">
 <div class="hero-text">
+{{ m.beats(28) }}
 <h1>{{ site.hero_title }}</h1>
 <p class="lead">{{ site.hero_text }}</p>
 <p class="who">Dr Fleur Bouwer · {{ site.tagline }}, Leiden University</p>
-<p><a class="btn btn-amber" href="{{ u('research/') }}">Explore the projects</a></p>
 </div>
 <figure class="hero-img" style="margin:0">
-<img src="{{ u('static/img/fleur-on-stage-1600.jpg') }}" srcset="{{ u('static/img/fleur-on-stage-900.jpg') }} 900w, {{ u('static/img/fleur-on-stage-1600.jpg') }} 1600w" sizes="(max-width: 800px) 100vw, 460px" alt="Fleur on stage with two metronomes on a table, in front of an audience, with brain illustrations on screens behind her" width="1600" height="1068">
+<img src="{{ u('static/img/fleur-on-stage-1600.jpg') }}" srcset="{{ u('static/img/fleur-on-stage-900.jpg') }} 900w, {{ u('static/img/fleur-on-stage-1600.jpg') }} 1600w" sizes="(max-width: 800px) 100vw, 380px" alt="Fleur on stage with two metronomes on a table, in front of an audience, with brain illustrations on screens behind her" width="1600" height="1068">
 </figure>
 </div>
 </section>
@@ -19,8 +18,10 @@
 <section class="section white">
 <div class="wrap">
 <div class="section-head"><h2>Latest news</h2><a class="more" href="{{ u('news/') }}">All news</a></div>
-{% for n in pinned %}{{ m.pinned_item(n, u) }}{% endfor %}
-<div class="news-grid">{% for n in latest[:3] %}{{ m.news_item(n, u, show_text=False) }}{% endfor %}</div>
+<div class="home-news">
+<div>{% for n in pinned %}{{ m.pinned_item(n, u) }}{% endfor %}</div>
+<div class="news compact">{% for n in latest[:3] %}{{ m.news_item(n, u, show_text=False) }}{% endfor %}</div>
+</div>
 </div>
 </section>
 <section class="section">
@@ -35,8 +36,8 @@
 <section class="section white">
 <div class="wrap two-col">
 <div class="main">
-<div class="section-head"><h2>Outreach</h2><a class="more" href="{{ u('outreach/') }}">All outreach</a></div>
-<div class="tiles">{% for t in tiles[:2] %}{{ m.tile(t, u) }}{% endfor %}</div>
+<div class="section-head"><h2>Media</h2><a class="more" href="{{ u('media/') }}">All media</a></div>
+<div class="mtiles">{% for n in watch[:2] %}{{ m.media_tile(n, u) }}{% endfor %}</div>
 </div>
 <div class="side">
 <div class="section-head"><h2>Who we are</h2></div>

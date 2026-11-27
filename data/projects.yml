@@ -1,7 +1,8 @@
 # Research projects (long-running lines of work).
 # A project can be fed by several grants, by student projects, or by collaborations.
 # People and publications link to a project by its id.
-# funding: list of {name, years}; shown as a simple list, not tied to specific studies.
+# funding: list of {name, years}; shown newest first, not tied to specific studies.
+# text: plain paragraphs; [link text](https://...) makes a link.
 
 - id: rhythm
   title: "Rhythm and the predicting brain"
@@ -10,11 +11,9 @@
   short_nl: "Hoe ons brein de maat vindt, en waarom de een meer ritmegevoel heeft dan de ander."
   art: beat
   text: |
-    When we listen to music, our brain constantly predicts when the next sound will arrive. Those predictions let us tap our foot, dance with others and enjoy a good groove. We can make them in two ways: by locking on to a regular beat, or by learning a rhythmic pattern that repeats. This project asks how these two kinds of prediction work, whether they rely on different systems in the brain, and why some people find the beat more easily than others.
+    When we listen to music, our brain constantly predicts when the next sound will arrive. That lets us tap along, dance together and enjoy a good groove. We study how the brain makes these predictions: by locking on to a regular beat, or by learning a rhythmic pattern.
 
-    We have shown that people can pick up a beat without musical training and even without paying attention, especially in rich, music-like sounds. EEG studies showed that predictions based on a beat and on a pattern look alike in behaviour but work differently in the brain, and leave different traces once the rhythm stops. Together with colleagues we have also studied beat perception in newborn babies and in monkeys.
-
-    Today we combine computational models of rhythm with behaviour, EEG and fMRI, in healthy listeners and in people with Parkinson's disease, and we have tested rhythmic abilities online in large groups of people together with the Amsterdam Music Lab.
+    We found that people can pick up a beat without musical training and even without paying attention, and that predictions based on a beat and on a pattern look alike in behaviour but work differently in the brain. With colleagues we also studied beat perception in newborn babies and in monkeys, built computational models of rhythm, and measured rhythmic abilities online with the [Amsterdam Music Lab](https://www.amsterdammusiclab.nl).
   funding:
     - {name: "Amsterdam Brain and Cognition (ABC) Talent Grant", years: "2017–2019"}
     - {name: "NWO Veni", years: "2021–2025"}
@@ -28,14 +27,12 @@
   short_nl: "We toetsen populaire claims over muziekles, musici en denkvermogen."
   art: steps
   text: |
-    Parents, schools and policymakers often hear that music lessons boost children's brain development, and that musicians have better memories than other people. Much of that belief rests on a handful of studies, some of them small. In this project we put these claims to careful, open tests.
+    Music lessons are often said to boost children's brain development, and musicians are said to have better memories than other people. We put such claims to careful, open tests.
 
-    With the international ManyMusicians network, led by Massimo Grassi and Francesca Talamini, we tested in many labs at once whether musicians really have better short-term memory than nonmusicians, and shared the resulting dataset on musicianship, cognition and personality with everyone.
-
-    In Leiden, together with Marieke Bos, we are repeating a famous 2004 study which found that children's IQ rose more after a year of music lessons. Over 300 six-year-olds at after-school care get a year of weekly recorder or singing lessons, drama lessons, or join a waitlist. Besides IQ we measure attention and self-control, musicality, wellbeing and social behaviour. The study plan is peer-reviewed and published before any data come in.
+    With the international ManyMusicians network we tested, in many labs at once, whether musicians have better short-term memory than nonmusicians, and shared the full dataset with everyone. In Leiden we are now repeating a well-known study on music lessons and children's IQ.
   funding:
     - {name: "Open Science NL (NWO), Replication Studies", years: "from 2026"}
-  collaborators: "Marieke Bos (Leiden University), ManyMusicians network; partners Opstoom, Leerorkest Nederland and Hart Haarlem"
+  collaborators: "Marieke Bos (Leiden University), Massimo Grassi, Francesca Talamini and the ManyMusicians network"
 
 - id: connection
   title: "Music and social connection"
@@ -44,9 +41,9 @@
   short_nl: "Brengt samen muziek beleven mensen dichter bij elkaar?"
   art: pairs
   text: |
-    Throughout human history, making music together has helped people connect and cooperate. When people move to the same rhythm, they often feel closer and are more willing to help each other. But what is the active ingredient: the music itself, the pleasure it brings, or the fact that people fall into sync?
+    Making music together has long helped people connect and cooperate. When people move to the same rhythm, they often feel closer and are more willing to help each other. But what is the active ingredient: the music, the pleasure it brings, or being in sync with each other?
 
-    We study whether simply listening to music together promotes cooperation, and whether that works through the body: listeners' heart rate and skin conductance starting to move in step. Pairs of participants listen to music either perfectly in sync or slightly apart, while we record their physiology and they play a game in which they can choose to cooperate. We also look at how rhythm, synchrony and reward are linked, and how rhythmic abilities compare across humans and other animals.
+    We study how rhythm, synchrony and reward are linked, and whether simply listening to music together can bring people closer.
   funding:
     - {name: "NWO Open Competition XS", years: "2025–2026"}
   collaborators: ""
@@ -58,10 +55,11 @@
   short_nl: "Kan muziek het leven met dementie of Parkinson verbeteren?"
   art: wave
   text: |
-    Musical abilities often survive long after other skills fade, and a rhythmic cue can help people with Parkinson's disease to walk. Music is widely recommended in care, but the evidence is often thin. Is it really the music that helps, and does it help everyone?
+    Musical abilities often last long after other skills fade, and a rhythmic beat can help people with Parkinson's disease to walk. We study what music can do in care, and how it works.
 
-    In a nursing home in Amsterdam we compared improvised singing sessions with the same sessions in which the singers talked instead of sang, so we could separate the effect of music from the effect of attention and company. We also study how people with Parkinson's disease predict rhythm, with the aim of tailoring rhythm-based therapy to the individual.
+    In a nursing home in Amsterdam we compared singing sessions with conversation sessions that were the same in every other way. This pilot showed that much of what such activities offer may come from the shared attention and contact, and that a well-matched comparison is what lets us see what music adds on top. In people with Parkinson's disease we study how they predict rhythm, so that rhythm-based therapy can be tailored to each person.
   funding:
+    - {name: "NWO Veni", years: "2021–2025"}
     - {name: "UvA Psychology Impact Grant", years: "2023"}
     - {name: "Distinguished Women Scientists Fund (travel grant, Parkinson's research in Canada)", years: "2017"}
   collaborators: "Esmee Verwijk, Jenny van der Steen, Thomas Johannsen (Genetic Choir); Stichting Here&Now, Zorggroep Amsterdam Oost, Ben Sajet Centrum"

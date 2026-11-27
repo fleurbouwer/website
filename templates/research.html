@@ -1,12 +1,8 @@
 {% extends "base.html" %}{% import "macros.html" as m with context %}
-{% block hero %}<section class="wrap page-hero"><h1>Projects</h1><p class="lead">Four long-running lines of research. Each brings together grants, student projects and collaborations, and lists the people and publications involved.</p></section>{% endblock %}
+{% block hero %}<section class="wrap page-hero"><h1>Projects</h1></section>{% endblock %}
 {% block main %}
 <section class="section"><div class="wrap"><div class="cards">
 {% for t in projects %}<a class="card" href="{{ u('research/' ~ t.id ~ '/') }}"><div class="art">{{ m.art(t.art) }}</div><h3>{{ t.title }}</h3><p>{{ t.short }}</p></a>
 {% endfor %}
-</div></div></section>
-<section class="section white"><div class="wrap"><div class="prose">
-<h2>How we work</h2>
-<p>We use behavioural experiments, computational models, physiological recordings, EEG and fMRI, at the Leiden Institute for Brain and Cognition. Where we can, we preregister our studies and share data and code openly.</p>
 </div></div></section>
 {% endblock %}

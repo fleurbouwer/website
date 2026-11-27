@@ -23,7 +23,11 @@ PREVIEW = "--preview" in sys.argv
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December"]
 KINDS = {"book": "Book", "paper": "Paper", "grant": "Grant", "media": "Media", "outreach": "Outreach", "talk": "Talk", "lab": "Lab", "music": "Music"}
-OUTREACH_KINDS = {"media", "outreach"}  # shown on the Outreach page, not the News page
+OUTREACH_KINDS = {"media", "outreach"}  # shown on the Media page, not the News page
+# Button text for an item's main outside link, when link_label is not given.
+LINK_LABELS = {"paper": "Read the paper", "grant": "About the grant", "book": "Pre-order from the publisher",
+               "talk": "More information", "lab": "More information", "music": "More information"}
+MEDIUM_LINK = {"video": "Watch the video", "audio": "Listen", "print": "Read the article", "event": "More information"}
 MEDIUMS = {"video": "Video", "audio": "Radio and podcasts", "print": "Print and online", "event": "Event"}
 KINDS_NL = {"talk": "Lezing", "music": "Muziek", "book": "Boek", "paper": "Artikel", "grant": "Beurs", "media": "Media", "outreach": "Publieksactiviteit", "lab": "Lab"}
 MONTHS_NL = ["januari", "februari", "maart", "april", "mei", "juni", "juli",
@@ -33,7 +37,6 @@ MONTHS_NL = ["januari", "februari", "maart", "april", "mei", "juni", "juli",
 REDIRECTS = {
     "about-fleur/": "team/",
     "latest/": "news/",
-    "media/": "outreach/#media",
     "publications/": None,  # same address on the new site
 }
 
@@ -60,6 +63,13 @@ def month(d, lang="en"):
     if isinstance(d, str):
         d = date.fromisoformat(d)
     return f"{names[d.month - 1]} {d.year}"
+
+
+def mdlinks(text):
+    """Turn [text](https://...) into links; everything else is escaped."""
+    html = str(escape(text))
+    html = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', html)
+    return Markup(html)
 
 
 def summary(text, limit=240):
@@ -89,15 +99,18 @@ def main():
         pr["news"] = [n for n in news if n.get("project") == pr["id"] and n["kind"] not in OUTREACH_KINDS]
         pr["people"] = [p for p in everyone if pr["id"] in p.get("projects", [])]
         pr["paragraphs"] = [x.strip() for x in pr["text"].strip().split("\n\n")]
+        pr["funding"] = sorted(pr.get("funding", []), key=lambda f: re.findall(r"\d{4}", f["years"])[0], reverse=True)
 
     for n in news:
-        n["dir"] = "outreach/" if n["kind"] in OUTREACH_KINDS else "news/"
-        if n.get("body"):
-            n["paragraphs"] = [x.strip() for x in n["body"].strip().split("\n\n")]
+        n["dir"] = "media/" if n["kind"] in OUTREACH_KINDS else "news/"
+        story = n.get("body") or n.get("text") or ""
+        n["paragraphs"] = [x.strip() for x in story.strip().split("\n\n") if x.strip()]
+        if n.get("link") and not n.get("link_label"):
+            n["link_label"] = MEDIUM_LINK.get(n.get("medium")) if n["kind"] in OUTREACH_KINDS else LINK_LABELS.get(n["kind"], "More information")
         if n.get("slug"):
             REDIRECTS[n["slug"] + "/"] = n["dir"] + n["slug"] + "/"
-        elif n.get("old_slug"):
-            REDIRECTS[n["old_slug"] + "/"] = n["dir"]
+        if n.get("old_slug"):
+            REDIRECTS[n["old_slug"] + "/"] = n["dir"] + n["slug"] + "/"
     media = [n for n in news if n["kind"] in OUTREACH_KINDS]
     # playable clips (YouTube or an audio file on this site) first, then the rest; newest first within each
     watch = [n for n in media if n.get("medium") in ("video", "audio")]
@@ -125,7 +138,7 @@ def main():
         {"path": "publications/", "label": "Publications"},
         {"path": "team/", "label": "Team"},
         {"path": "news/", "label": "News"},
-        {"path": "outreach/", "label": "Outreach"},
+        {"path": "media/", "label": "Media"},
         {"path": "book/", "label": "Book"},
         {"path": "contact/", "label": "Contact"},
     ]
@@ -134,7 +147,7 @@ def main():
         {"path": "publications/", "label": "Publicaties"},
         {"path": "team/", "label": "Team"},
         {"path": "news/", "label": "Nieuws"},
-        {"path": "outreach/", "label": "Voor publiek"},
+        {"path": "media/", "label": "Media"},
         {"path": "book/", "label": "Boek"},
         {"path": "contact/", "label": "Contact"},
     ]
@@ -144,6 +157,7 @@ def main():
     env.filters["boldme"] = boldme
     env.filters["month"] = month
     env.filters["summary"] = summary
+    env.filters["mdlinks"] = mdlinks
 
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -188,7 +202,7 @@ def main():
         if n.get("slug"):
             render("article.html", f"{n['dir']}{n['slug']}/index.html", n=n, title=n["title"],
                    description=n.get("text") or n["title"], section=n["dir"], lang_item=n.get("lang"))
-    render("outreach.html", "outreach/index.html", title="Outreach", section="outreach/")
+    render("media.html", "media/index.html", title="Media", section="media/")
     render("book.html", "book/index.html", title="What Is Music For?", section="book/",
            description="What Is Music For?, a popular science book by Fleur Bouwer (Bristol University Press, March 2027).")
     render("contact.html", "contact/index.html", title="Contact", section="contact/")

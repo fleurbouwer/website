@@ -1,5 +1,5 @@
 {% extends "base.html" %}{% import "macros.html" as m with context %}
-{% block hero %}<section class="wrap page-hero"><h1>News</h1><p class="lead">New papers, grants, talks and lab news. Media appearances and outreach are on the <a href="{{ u('outreach/') }}" style="color:inherit">Outreach</a> page.</p></section>{% endblock %}
+{% block hero %}<section class="wrap page-hero"><h1>News</h1><p class="lead">Papers, grants, talks and lab news. Radio, TV and other appearances are under <a href="{{ u('media/') }}" style="color:inherit">Media</a>.</p></section>{% endblock %}
 {% block main %}
 <section class="section"><div class="wrap" style="max-width:900px">
 <div class="filters" role="group" aria-label="Filter news" hidden>
@@ -7,14 +7,13 @@
 {% for k, label in news_kinds.items() %}<button type="button" data-filter="{{ k }}" aria-pressed="false" id="{{ k }}">{{ label }}</button>{% endfor %}
 </div>
 {% for n in pinned %}{{ m.pinned_item(n, u) }}{% endfor %}
-{% for year, items in news_by_year %}<h2 class="year news-year">{{ year }}</h2><div class="news">{% for n in items %}{{ m.news_item(n, u) }}{% endfor %}</div>{% endfor %}
+<div class="news">{% for n in latest %}{{ m.news_item(n, u) }}{% endfor %}</div>
 </div></section>
 {% endblock %}
 {% block scripts %}<script>
 (function(){var g=document.querySelector('.filters');if(!g)return;g.hidden=false;
 function set(f){g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.filter===f)});
-document.querySelectorAll('.news-item,.pinned').forEach(function(a){a.hidden=f!=='all'&&a.dataset.kind!==f});
-document.querySelectorAll('.news-year').forEach(function(h){var d=h.nextElementSibling;var any=d.querySelector('.news-item:not([hidden])');h.hidden=!any;d.hidden=!any;});}
+document.querySelectorAll('.news-item,.pinned').forEach(function(a){a.hidden=f!=='all'&&a.dataset.kind!==f});}
 g.addEventListener('click',function(e){var b=e.target.closest('button');if(b)set(b.dataset.filter)});
 var h=location.hash.slice(1);if(h&&g.querySelector('[data-filter="'+h+'"]'))set(h);})();
 </script>{% endblock %}
