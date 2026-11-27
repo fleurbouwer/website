@@ -9,7 +9,7 @@
 # For media and outreach items: medium (video | audio | print | event), outlet (shown on the tile),
 #   youtube (video id: the clip plays on the tile), thumb (still image in static/news/ for the tile).
 # pinned: true keeps an item at the top of the home page and the news page.
-# old_slug: address of the post on the old WordPress site, if different from slug (forwards to the new page).
+# old_slug: address of the post on the old WordPress site (fleurbouwer.nl/<old_slug>/ forwards to the new page).
 
 - date: '2026-11-12'
   kind: book
@@ -58,6 +58,7 @@
   more_links:
   - label: Data and code
     url: https://osf.io/kzg2e/overview?view_only=34af7d2af4854bffbaa247d8513bb14b
+  old_slug: new-paper-in-cognition-modelling-processing-of-rhythmic-patterns
 - date: '2025-11-06'
   kind: paper
   title: 'New paper: Do Musicians Have Better Short-Term Memory Than Nonmusicians? A Multilab Study'
@@ -68,6 +69,7 @@
   link: https://doi.org/10.1177/25152459251379432
   link_label: Read the paper
   image: 2025-multilab-figure.jpg
+  old_slug: new-paper-do-musicians-have-better-short-term-memory-than-nonmusicians-a-multilab-study
 - date: '2025-09-26'
   kind: paper
   title: 'New paper in Cerebral Cortex: EEG responses to rhythm at different tempi'
@@ -81,6 +83,7 @@
   - label: Data and code
     url: https://osf.io/ghp94/
   image: 2025-cerebral-cortex-figure.jpg
+  old_slug: new-paper-eeg-responses-to-rhythm-at-different-tempi
 - date: 2025-09
   kind: media
   medium: print
@@ -100,6 +103,7 @@
   link: https://blijfnieuwsgierig.nl/vragen/hoe-komt-het-dat-mijn-maatgevoel-niet-zo-goed-is/
   link_label: Lees het antwoord
   slug: nemo-blijf-nieuwsgierig
+  old_slug: nemo-blijf-nieuwsgierig
 - date: '2024-11-26'
   kind: media
   medium: audio
@@ -108,6 +112,7 @@
   lang: nl
   text: Bij BNN/Vara Alledaagse Vragen legt Fleur uit wat ritmegevoel te maken heeft met dansen.
   slug: waarom-tellen-dansers-af-met-5678
+  old_slug: waarom-tellen-dansers-af-met-5678
 - date: 2024-11
   kind: grant
   title: NWO grant for Tuning in together
@@ -127,6 +132,7 @@
   link: https://app.amsterdammusiclab.nl/thkids/
   link_label: Speel ToontjeHoger Kids
   image: 2024-3-october-toontjehoger-kids.jpg
+  old_slug: 3-october-university
 - date: '2024-07-26'
   kind: media
   medium: print
@@ -137,6 +143,7 @@
   link: https://www.volkskrant.nl/muziek/hits-van-adele-u2-jason-mraz-waarom-klinken-ze-allemaal-hetzelfde-omdat-de-basis-hetzelfde-is~b0dcbe3d/
   link_label: Lees het artikel
   slug: waarom-lijken-veel-liedjes-zo-op-elkaar
+  old_slug: waarom-lijken-veel-liedjes-zo-op-elkaar
 - date: '2024-07-15'
   kind: paper
   title: 'New chapter out: how to use ERPs to study beat perception'
@@ -153,6 +160,7 @@
   - label: Open-access preprint
     url: https://doi.org/10.31234/osf.io/azk9q
   image: 2024-erp-chapter-figure.jpg
+  old_slug: updated-chapter-on-probing-beat-perception-with-erps-out-in-neurobiology-of-interval-timing
 - date: '2024-06-15'
   kind: outreach
   medium: video
@@ -168,6 +176,7 @@
   more_links:
   - label: Over het project (NWO)
     url: https://www.nwo.nl/projecten/nwa139723021
+  old_slug: snaartjes-festival-2024
 - date: '2024-04-26'
   kind: media
   medium: print
@@ -178,12 +187,14 @@
   link: https://www.volkskrant.nl/muziek/je-hebt-me-beschadigd-brult-de-8-jarige-vrolijk-mee-waarom-zijn-artiesten-als-meau-en-flemming-zo-populair-bij-kinderen~b7d89e92/
   link_label: Lees het artikel
   slug: waarom-zijn-meau-en-flemming-zo-populair-bij-kinderen
+  old_slug: waarom-zijn-meau-en-flemming-zo-populair-bij-kinderen
 - date: '2023-06-09'
   kind: lab
   title: 'Meedoen aan onderzoek: hoe muzikaal ben jij?'
   lang: nl
   text: Weten de mensen om jou heen hoeveel je met muziek hebt? Of weet je dit van de mensen om jou heen? Wij onderzoeken of iemand voor een ander kan inschatten hoeveel betekenis diegene aan muziek geeft. Dit kan bijvoorbeeld belangrijk zijn bij muziektherapie.
   slug: participate-in-research-how-musical-are-you-dutch-only
+  old_slug: participate-in-research-how-musical-are-you-dutch-only
 - date: '2022-11-30'
   kind: outreach
   medium: event
@@ -200,6 +211,7 @@
   more_links:
   - label: Listen to the radio fragment (in Dutch)
     url: https://www.nporadio1.nl/fragmenten/de-nacht-van/e93aabcd-d26c-4077-a72d-b7900bf2b35a/2022-12-19-iedereen-is-muzikaal
+  old_slug: launch-of-toontjehoger
 - date: '2022-10-30'
   kind: media
   medium: video
@@ -209,6 +221,7 @@
   link: https://www.npostart.nl/VPWON_1340578
   link_label: Watch on NPO Start
   slug: item-on-amsterdam-dance-event-in-atlas-tv
+  old_slug: item-on-amsterdam-dance-event-in-atlas-tv
 - date: '2022-02-28'
   kind: outreach
   medium: event
@@ -218,6 +231,7 @@
   link: https://www.nemosciencemuseum.nl/nl/wat-is-er-te-doen/activiteiten/kinderlezingen/heb-ik-een-goed-ritmegevoel/
   link_label: NEMO’s report (in Dutch)
   slug: nemo-childrens-lecture
+  old_slug: nemo-childrens-lecture
 - date: '2021-11-29'
   kind: outreach
   medium: video
@@ -228,6 +242,7 @@
   link: https://www.universiteitvannederland.nl/college/waarom-kan-jouw-partner-niet-dansen
   link_label: Watch the lecture (in Dutch)
   slug: lecture-universiteit-van-nederland-online
+  old_slug: lecture-universiteit-van-nederland-online
 - date: '2021-11-29'
   kind: paper
   title: 'Preprint: "A silent disco: Persistent entrainment of low-frequency neural oscillations underlies beat-based, but not pattern-based temporal expectations"'
@@ -245,6 +260,7 @@
     oscillations may be specific to beat-based expectations. When studying responses to complex rhythmic stimuli, like in music and language, both types of expectations should therefore be considered.'
   link: https://doi.org/10.1101/2020.01.08.899278
   link_label: Read the preprint
+  old_slug: preprint-a-silent-disco-persistent-entrainment-of-low-frequency-neural-oscillations-underlies-beat-based-but-not-pattern-based-temporal-expectations
 - date: '2021-11-16'
   kind: media
   medium: video
@@ -254,6 +270,7 @@
   link: https://www.rtlnieuws.nl/editienl/artikel/5267326/every-breath-you-take-muziek-hit-police-wanneer-luisteren
   link_label: Watch the item (RTL)
   slug: tv-item-in-editienl-on-how-musical-preference-fluctuates-during-the-day
+  old_slug: tv-item-in-editienl-on-how-musical-preference-fluctuates-during-the-day
 - date: '2021-08-27'
   kind: paper
   title: Commentary about individual differences out in Journal of Cognition
@@ -269,6 +286,7 @@
     Individual differences in cognitive performance can be quantitative or qualitative in nature. Accounting for qualitative as well as quantitative individual differences is of importance for cognitive neuroscience, where a central goal is not only to relate brain function to behavior generally, but also to understand and predict individual behavior from neural data. In turn, cognitive neuroscience can help determine the nature of individual differences by revealing the underlying neural mechanisms and uncover qualitative individual differences that are not immediately apparent from behavioral data, enhancing our understanding of why and how people behave the way they do.'
   link: https://doi.org/10.5334/joc.170
   link_label: Read the commentary
+  old_slug: commentary-about-individual-differences-out-in-journal-of-cognition
 - date: '2021-08-24'
   kind: paper
   title: Paper on rhythmic abilities in humans and animals out in Phil Trans
@@ -285,6 +303,7 @@
     contrast, research in mammals has primarily focused on rhythm production rather than perception. Many experiments also do not differentiate between possible components of rhythmic abilities, such as processing of single temporal intervals, rhythmic patterns, a regular beat or hierarchical metrical structures. For future research, we suggest a careful choice of paradigm to aid cross-species comparisons, and a critical consideration of the multifaceted abilities that underlie rhythmic behaviour.'
   link: https://doi.org/10.1098/rstb.2020.0335
   link_label: Read the paper
+  old_slug: paper-on-rhythmic-abilities-in-humans-and-animals-out-in-phil-trans
 - date: '2021-07-06'
   kind: talk
   title: Symposium on sad music
@@ -292,6 +311,7 @@
   link: http://mcg.uva.nl/symposium
   link_label: Watch the symposium
   slug: symposium-on-sad-music
+  old_slug: symposium-on-sad-music
 - date: '2021-07-06'
   kind: media
   medium: print
@@ -301,6 +321,7 @@
   link: https://www.volkskrant.nl/wetenschap/dit-weekend-weer-de-eerste-festivals-waarom-houden-we-zo-van-muziek-en-heeft-dat-ook-nut~baffd6ae/
   link_label: Read the article (in Dutch)
   slug: why-do-we-like-music-article-in-the-volkskrant
+  old_slug: why-do-we-like-music-article-in-the-volkskrant
 - date: '2021-05-28'
   kind: media
   medium: video
@@ -315,6 +336,7 @@
   more_links:
   - label: Watch the video
     url: https://youtu.be/iqJSfKFYDrQ
+  old_slug: item-in-kidsweek-about-earworms-in-dutch
 - date: '2021-04-25'
   kind: paper
   title: How can we test rhythmic abilities in human and non-human animals? New preprint on PsyArxiv!
@@ -327,6 +349,7 @@
     In the paper, co-authored by Carel ten Cate, Vivek Nityananda, and Andrew Rouse, we discuss how different paradigms are used in different species. For example, birds are often tested on their rhythm perception, while monkeys are often tested on rhythm production, making it very hard to compare their abilities. The paper is now available as a preprint on PsyArxiv!'
   link: https://doi.org/10.31234/osf.io/pu9yh
   link_label: Read the preprint
+  old_slug: how-can-we-test-rhythmic-abilities-in-human-and-non-human-animals-new-preprint-on-psyarxiv
 - date: '2020-11-26'
   kind: media
   medium: audio
@@ -334,6 +357,7 @@
   title: Interview on Radio1 Focus
   text: 'It was a bit early: 2 am in Hilversum. But also very special to enter the very silent Media Park in the middle of the night, and to have time for an elaborate interview about music, science, and why I happen to always listen to Frozen songs.'
   slug: interview-on-radio1-focus
+  old_slug: interview-on-radio1-focus
 - date: '2020-11-05'
   kind: grant
   title: Awarded NWO Veni grant
@@ -342,6 +366,7 @@
   link: https://www.nwo.nl/en/news/162-researchers-awarded-nwo-veni-grant-worth-250000-euros
   link_label: NWO press release
   slug: awarded-nwo-veni-grant
+  old_slug: awarded-nwo-veni-grant
 - date: '2020-06-25'
   kind: paper
   title: Paper on beat-based and memory-based expectations out in Journal of Cognitive Neuroscience
@@ -360,6 +385,7 @@
     url: https://doi.org/10.1101/613398
   - label: Data and code
     url: https://osf.io/vfhqr/
+  old_slug: paper-on-beat-based-and-memory-based-expectations-out-in-journal-of-cognitive-neuroscience
 - date: '2019-04-23'
   kind: paper
   title: 'New preprint on BioRxiv: is beat perception special?'
@@ -375,6 +401,7 @@
     Behaviorally and using EEG, we looked at the effects of beat-based and memory-based expectations on auditory processing with and without attention. At expected time points, both beat-based and memory-based expectations facilitated target detection and led to attenuation of P1 and N1 responses, even when expectations were task-irrelevant (unattended). At unexpected time points, we found reduced target detection and enhanced N1 responses when beat-based expectations could be formed, regardless of the presence of memory-based expectations or task relevance. This latter finding supports the notion that periodicity selectively induces rhythmic fluctuations in neural excitability and furthermore indicates that while beat-based and memory-based expectations may similarly affect auditory processing of expected events, their underlying neural mechanisms may be different.'
   link: https://doi.org/10.1101/613398
   link_label: Read the preprint
+  old_slug: new-preprint-on-biorxiv-is-beat-perception-special
 - date: '2018-07-16'
   kind: paper
   title: Paper on beat perception in monkeys accepted in Frontiers in Neuroscience
@@ -390,6 +417,7 @@
     The results reveal that monkeys are sensitive to the isochrony of the stimulus, but not its metrical structure. The MMN was influenced by the isochrony of the stimulus, resulting in a larger MMN in the isochronous as opposed to the jittered condition. However, the MMN for both monkeys showed no interaction between metrical position and isochrony. So, while the monkey brain appears to be sensitive to the isochrony of the stimulus, we find no evidence in support of beat perception. We discuss these results in the context of the gradual audiomotor evolution (GAE) hypothesis (Merchant and Honing, 2014) that suggests beat-based timing to be omnipresent in humans but only weakly so or absent in non-human primates.'
   link: https://doi.org/10.3389/fnins.2018.00475
   link_label: Read the paper
+  old_slug: paper-on-beat-perception-in-monkeys-accepted-in-frontiers-in-neuroscience
 - date: '2018-01-30'
   kind: paper
   title: Paper on syntax in music and language accepted in Frontiers in Psychology
@@ -406,6 +434,7 @@
     interaction between language and music syntax; and this interaction seems to indicate the use of distinct, however, interacting mechanisms as part of decision making strategy. This interaction seems to be subject of an increase of attentional load and domain proficiency. Our study contributes to the long-lasting debate about the commonalities between language and music by providing evidence for their interaction at a more domain-general level.'
   link: https://doi.org/10.3389/fpsyg.2018.00038
   link_label: Read the paper
+  old_slug: paper-on-syntax-in-music-and-language-accepted-in-frontiers-in-psychology
 - date: '2018-01-10'
   kind: paper
   title: Paper on rhythmic complexity accepted in PLOS ONE
@@ -422,6 +451,7 @@
     the importance of carefully designing rhythms for social and clinical applications of beat perception, as not all listeners treat all rhythms alike.'
   link: https://doi.org/10.1371/journal.pone.0190322
   link_label: Read the paper
+  old_slug: paper-on-rhythmic-complexity-accepted-in-plos-one
 - date: '2017-12-20'
   kind: grant
   title: Travel grant awarded by the Landelijk Netwerk Vrouwelijke Hoogleraren
@@ -430,6 +460,7 @@
   link: https://www.lnvh.nl/a-1662/lnvh-newsletter-december-2017
   link_label: LNVH newsletter
   slug: travel-grant-awarded-by-the-landelijk-netwerk-vrouwelijke-hoogleraren
+  old_slug: travel-grant-awarded-by-the-landelijk-netwerk-vrouwelijke-hoogleraren
 - date: '2017-12-01'
   kind: talk
   title: Presenting at SMART and NVP
@@ -442,6 +473,7 @@
 
 
     At NVP, I will present EEG data looking at the difference between beat-based and memory-based expectations in musical rhythm.'
+  old_slug: presenting-at-smart-and-nvp
 - date: '2017-11-25'
   kind: outreach
   medium: video
@@ -452,6 +484,7 @@
   link: https://www.youtube.com/watch?v=Af4W-tFNlEc
   link_label: Watch the lecture on YouTube
   slug: mini-lecture-during-the-mensa-slimmeriquiz
+  old_slug: mini-lecture-during-the-mensa-slimmeriquiz
 - date: '2017-11-16'
   kind: media
   medium: print
@@ -461,6 +494,7 @@
   link: https://www.quest.nl/mens/gezondheid/a26238634/dansen-zonder-talent/
   link_label: Read the article in Quest (in Dutch)
   slug: can-everyone-learn-to-dance-article-in-popular-science-magazine-quest-about-beat-perception
+  old_slug: can-everyone-learn-to-dance-article-in-popular-science-magazine-quest-about-beat-perception
 - date: '2017-06-23'
   kind: talk
   title: 'Conference season has started: Presenting at RPPW, ICON and TRF'
@@ -470,17 +504,20 @@
   more_links:
   - label: TRF 2017 poster (PDF)
     url: static/news/2017-poster-trf.pdf
+  old_slug: conference-season-presenting-at-rppw-icon-and-trf
 - date: '2016-12-12'
   kind: lab
   title: New position as Postdoctoral Researcher & Lecturer at University of Amsterdam
   text: I am happy to announce that upon my return from maternity leave, starting January 1st, 2017, I will be working as a postdoctoral researcher and lecturer in the Cognition & Plasticity Lab, supervised by Dr. Heleen Slagter, at the Psychology Department of the University of Amsterdam. I am excited to start my new position!
   slug: new-position-as-postdoctoral-researcher-lecturer-at-university-of-amsterdam
+  old_slug: new-position-as-postdoctoral-researcher-lecturer-at-university-of-amsterdam
 - date: '2016-09-01'
   kind: grant
   title: ABC Talent Grant
   project: rhythm
   text: I am the lucky recipient of one of two ABC Talent Grants, awarded in September 2016 by Amsterdam Brain and Cognition. The purpose of this grant (100.000 euros) is to spend one year as a postdoctoral researcher at UvA, continuing my research on rhythm and beat perception in the brain. I will be supervised by Dr. Heleen Slagter and Prof. Henkjan Honing. Dr. Slagter is an expert on predictive processing in the brain, and I am very much looking forward to working with her on connecting my research about rhythm and beat perception with general theories about predictive processing!
   slug: abc-talent-grant
+  old_slug: abc-talent-grant
 - date: '2016-06-11'
   kind: media
   medium: audio
@@ -490,6 +527,7 @@
   link: https://www.nporadio1.nl/nooit-meer-slapen/onderwerpen/361106-fleur-bouwer-iedereen-heeft-een-goed-ritmegevoel
   link_label: Listen at NPO Radio 1
   slug: interview-in-vpro-nooit-meer-slapen
+  old_slug: interview-in-vpro-nooit-meer-slapen
 - date: '2016-06-02'
   kind: media
   medium: audio
@@ -501,6 +539,7 @@
   link: http://www.bnr.nl/nieuws/wetenschap/10305750/iedereen-hoort-de-maat-van-de-muziek
   link_label: Read the BNR article (in Dutch)
   audio: 2016-bnr-nieuwsradio.mp3
+  old_slug: item-about-my-dissertation-on-bnr-nieuwsradio
 - date: '2016-05-27'
   kind: media
   medium: print
@@ -510,6 +549,7 @@
   link: http://www.uva.nl/en/news-events/news/uva-news/uva-news/uva-news/content/folder-3/2016/05/brain-picks-up-the-beat-of-music-automatically.html
   link_label: Read the UvA news item
   slug: my-dissertation-on-the-uva-homepage
+  old_slug: my-dissertation-on-the-uva-homepage
 - date: '2016-05-13'
   kind: lab
   title: 'Save the date: Workshop on beat perception and temporal prediction on June 7th 2016'
@@ -519,6 +559,7 @@
   more_links:
   - label: Workshop programme (PDF)
     url: static/news/2016-workshop-programme.pdf
+  old_slug: save-the-date-mini-workshop-on-beat-perception-and-temporal-prediction-on-june-7th
 - date: '2016-05-13'
   kind: lab
   title: PhD defence on 8 June 2016
@@ -528,6 +569,7 @@
 
 
     On the afternoon of Tuesday, June 7th, from 14.00 till 17.00 h, we will host a mini-workshop on beat perception and temporal predictions. You are cordially invited to join us for an afternoon of inspiring talks about these topics. Confirmed speakers include Dr. Jessica Grahn, Prof. Dr. Henkjan Honing, Prof. Dr. Sonja Kotz, Prof. Dr. István Winkler, and Dr. Rebecca Schaefer.'
+  old_slug: phd-dissertation-available-defense-on-june-8th-2016
 - date: '2016-02-29'
   kind: paper
   title: Paper accepted for publication in Neuropsychologia
@@ -546,6 +588,7 @@
     file: sounds/2016-regular-sequence.mp3
   - label: Jittered sequence
     file: sounds/2016-jittered-sequence.mp3
+  old_slug: paper-accepted-for-publication-in-neuropsychologia
 - date: '2016-02-29'
   kind: paper
   title: New paper on complexity in rhythm submitted
@@ -598,6 +641,7 @@
     file: sounds/2016-rhythm-10-intensity.mp3
   - label: Rhythm 10, temporal accents
     file: sounds/2016-rhythm-10-temporal.mp3
+  old_slug: new-paper-on-complexity-in-rhythm-submitted-for-publication
 - date: '2015-08-11'
   kind: media
   medium: video
@@ -607,6 +651,7 @@
   link: http://www.rtlnieuws.nl/editienl/klapp-eens-je-handjes
   link_label: Watch the item (RTL)
   slug: item-about-beat-perception-in-rtl-editie-nl
+  old_slug: item-about-beat-perception-in-rtl-editie-nl
 - date: '2015-07-29'
   kind: paper
   title: 'Paper out in Frontiers in Psychology: temporal attending and prediction'
@@ -623,6 +668,7 @@
   sounds:
   - label: Sound example
     file: sounds/2015-frontiers-sound-example.mp3
+  old_slug: f-l-bouwer-h-honing-2015-temporal-attending-and-prediction-influence-the-perception-of-metrical-rhythm-evidence-from-reaction-times-and-erps
 - date: '2014-10-10'
   kind: paper
   title: 'Chapter published by Springer: measuring beat perception with ERPs'
@@ -638,6 +684,7 @@
     Published by Springer'
   link: https://doi.org/10.1007/978-1-4939-1782-2_16
   link_label: Read the chapter
+  old_slug: honing-h-bouwer-f-l-haden-g-f-2014-perceiving-temporal-regularity-in-music-the-role-of-auditory-event-related-potentials-erps-in-probing-beat-perception
 - date: '2014-05-28'
   kind: paper
   title: 'Paper out in PLOS ONE: beat perception without attention'
@@ -654,6 +701,7 @@
   sounds:
   - label: Sound example
     file: sounds/2014-plos-one-sound-example.mp3
+  old_slug: bouwer-f-l-van-zuijen-t-l-honing-h-2014-beat-processing-is-pre-attentive-for-metrically-simple-rhythms-with-clear-accents-an-erp-study
 - date: '2013-04-13'
   kind: media
   medium: audio
@@ -661,6 +709,7 @@
   title: NCRV Cappuccino!
   text: I appeared in the NCRV radio show Cappuccino to talk about music and the brain (in Dutch).
   slug: nederlands-ncrv-cappuccino
+  old_slug: nederlands-ncrv-cappuccino
 - date: '2013-03-20'
   kind: media
   medium: print
@@ -672,6 +721,7 @@
   more_links:
   - label: Read the portrait (PDF, in Dutch)
     url: static/news/2013-folia-magazine-interview.pdf
+  old_slug: nederlands-interview-in-folia-magazine
 - date: '2013-02-02'
   kind: music
   title: Finzi
@@ -683,3 +733,4 @@
     Finzi klarinetconcert from Fleur Bouwer on Vimeo.'
   link: https://vimeo.com/63930811
   link_label: Watch on Vimeo
+  old_slug: finzi

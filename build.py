@@ -107,8 +107,6 @@ def main():
         n["paragraphs"] = [x.strip() for x in story.strip().split("\n\n") if x.strip()]
         if n.get("link") and not n.get("link_label"):
             n["link_label"] = MEDIUM_LINK.get(n.get("medium")) if n["kind"] in OUTREACH_KINDS else LINK_LABELS.get(n["kind"], "More information")
-        if n.get("slug"):
-            REDIRECTS[n["slug"] + "/"] = n["dir"] + n["slug"] + "/"
         if n.get("old_slug"):
             REDIRECTS[n["old_slug"] + "/"] = n["dir"] + n["slug"] + "/"
     media = [n for n in news if n["kind"] in OUTREACH_KINDS]
