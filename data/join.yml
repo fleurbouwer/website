@@ -13,10 +13,12 @@ phd_postdoc: |
 funding:
   - {name: "Marie Skłodowska-Curie Postdoctoral Fellowships", who: "postdocs who have not recently lived or worked in the Netherlands"}
   - {name: "NWO Veni", who: "postdocs up to three years after their PhD"}
+  - {name: "NWO Mosaic", who: "PhD candidates from groups that are underrepresented in Dutch academia (see the NWO call for who can apply)"}
+  - {name: "NWO PhDs in the Humanities", who: "PhD projects with a clear humanities angle, with a co-supervisor in a humanities faculty"}
   - {name: "Scholarships from your home country", who: "PhD candidates, for example from the China Scholarship Council"}
 
 students: |
-  Students at Leiden University are welcome to do a thesis or internship with us. Send me an email with your study programme, when you would like to start and for how long, and what interests you about our research.
+  Psychology students at Leiden University are welcome to do their thesis or internship with us. Send me an email with your programme, when you would like to start and for how long, and what interests you about our research. I can only supervise students from the Leiden psychology programmes.
 
 not: |
   I cannot reply to general requests for a position, or to letters that mostly repeat the keywords on this website. A short, specific email gets a much better response.
