@@ -92,6 +92,7 @@ def main():
     news = sorted(load("news"), key=lambda n: str(n["date"]), reverse=True)
     team = load("team")
     outreach = load("outreach")
+    join = load("join")
 
     projects_by_id = {p["id"]: p for p in projects}
     everyone = [dict(p) for p in team["current"]] + [dict(p, alumnus=True) for p in team["alumni"]]
@@ -128,6 +129,8 @@ def main():
         news_by_year[-1][1].append(n)
     latest = [n for n in news if not n.get("pinned")]
 
+    # Materials page: publications with data, code or sound examples (anything but a preprint link)
+    materials = [p for p in pubs if any("preprint" not in l["label"].lower() for l in p.get("links") or [])]
     years = sorted({p["year"] for p in pubs}, reverse=True)
     pubs_by_year = [(y, [p for p in pubs if p["year"] == y]) for y in years]
     outreach["book"]["paragraphs"] = [x.strip() for x in outreach["book"]["text"].strip().split("\n\n")]
@@ -166,7 +169,7 @@ def main():
 
     common = dict(site=site, projects=projects, projects_by_id=projects_by_id, pubs=pubs, pubs_by_year=pubs_by_year,
                   news=news, pinned=pinned, latest=latest, news_by_year=news_by_year, team=team, outreach=outreach, tiles=tiles,
-                  media=media, watch=watch, medium_link_nl=MEDIUM_LINK_NL, press=press, events=events, news_kinds=news_kinds, mediums=MEDIUMS,
+                  media=media, watch=watch, join=join, materials=materials, medium_link_nl=MEDIUM_LINK_NL, press=press, events=events, news_kinds=news_kinds, mediums=MEDIUMS,
                   kinds=KINDS, kinds_nl=KINDS_NL)
 
     def render(template, path, **ctx):
@@ -206,6 +209,10 @@ def main():
     render("book.html", "book/index.html", title="What Is Music For?", section="book/",
            description="What Is Music For?, a popular science book by Fleur Bouwer (Bristol University Press, March 2027).")
     render("contact.html", "contact/index.html", title="Contact", section="contact/")
+    render("join.html", "join/index.html", title="Join the lab", section="team/",
+           description="How to join Fleur Bouwer's lab at Leiden University: open positions, fellowships and student projects.")
+    render("materials.html", "materials/index.html", title="Materials", section="publications/",
+           description="Data, analysis code and sound examples from Fleur Bouwer's studies on rhythm and music.")
     render("nl.html", "nl/index.html", title="In het Nederlands", lang="nl", section="nl/",
            description="Fleur Bouwer onderzoekt muziek, ritme en het brein aan de Universiteit Leiden.")
     render("404.html", "404.html", title="Page not found")

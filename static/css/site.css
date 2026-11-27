@@ -280,3 +280,6 @@ h3{font-size:19px}
 .team-photo img{border-radius:18px;width:220px}
 @media (max-width:600px){.team-photo{flex-basis:160px}.team-photo img{width:160px}}
 .news-grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.join-band{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;background:var(--paper);border-radius:16px;padding:22px 26px}
+.join-band p{max-width:640px;margin-top:6px;color:var(--muted)}
+.note{border-left:3px solid var(--amber);padding:8px 0 8px 14px;color:var(--muted);font-size:16px}

@@ -32,7 +32,7 @@
 <div class="wrap site-foot">
 <div class="foot-row">
 <span>{{ site.affiliation }} · <a href="mailto:{{ site.email }}">{{ site.email }}</a></span>
-<span class="foot-links">{% for l in site.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</span>
+<span class="foot-links"><a href="{{ u('materials/') }}">Materials</a><a href="{{ u('join/') }}">Join the lab</a>{% for l in site.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</span>
 </div>
 <p class="ai-note"{% if lang == 'nl' %} lang="nl"{% endif %}>{{ site.ai_note_nl if lang == 'nl' else site.ai_note }}</p>
 </div>

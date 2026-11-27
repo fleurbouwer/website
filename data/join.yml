@@ -1,0 +1,22 @@
+# The "Join the lab" page (join/). Edit open_positions when there is a vacancy:
+#   - {title: "PhD candidate on ...", deadline: "2027-01-15", url: "https://..."}
+open_positions: []
+
+intro: |
+  I am always happy to hear from people with a strong idea that fits our research. In the Netherlands, PhD and postdoc positions are almost always tied to a funded project, so unless a vacancy is listed below, joining the lab starts with finding funding together.
+
+phd_postdoc: |
+  If there is no vacancy, the way in is a fellowship or grant that you apply for with me as your host. Get in touch if you have a concrete research idea that connects to one of our projects, and a funding scheme you are eligible for. If the fit is good, we can develop the proposal together.
+
+  In your email, please include your CV, half a page on the idea you would like to work on and how it links to our work, and the funding scheme you have in mind, with its deadline.
+
+funding:
+  - {name: "Marie Skłodowska-Curie Postdoctoral Fellowships", who: "postdocs who have not recently lived or worked in the Netherlands"}
+  - {name: "NWO Veni", who: "postdocs up to three years after their PhD"}
+  - {name: "Scholarships from your home country", who: "PhD candidates, for example from the China Scholarship Council"}
+
+students: |
+  Students at Leiden University are welcome to do a thesis or internship with us. Send me an email with your study programme, when you would like to start and for how long, and what interests you about our research.
+
+not: |
+  I cannot reply to general requests for a position, or to letters that mostly repeat the keywords on this website. A short, specific email gets a much better response.

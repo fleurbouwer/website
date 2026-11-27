@@ -41,7 +41,7 @@
 {% macro pub(p, u) -%}
 <li class="pub" data-projects="{{ p.projects|join(' ') }}">
 <p class="ref">{{ p.authors|boldme }} ({{ p.year }}). {{ p.title }}. <em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}.</p>
-<p class="pub-links">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">doi.org/{{ p.doi }}</a>{% endif %}{% for l in p.links or [] %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+<p class="pub-links">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">doi.org/{{ p.doi }}</a>{% endif %}{% for l in p.links or [] %}<a href="{{ l.url if l.url.startswith('http') else u(l.url) }}">{{ l.label }}</a>{% endfor %}</p>
 </li>
 {%- endmacro %}
 

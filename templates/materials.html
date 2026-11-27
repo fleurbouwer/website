@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% import "macros.html" as m with context %}
+{% block hero %}<section class="wrap page-hero"><h1>Materials</h1><p class="lead">Data, analysis code and sound examples from our studies. Feel free to use them, and please cite the paper they belong to.</p></section>{% endblock %}
+{% block main %}
+<section class="section"><div class="wrap" style="max-width:900px">
+<ul class="pubs">{% for p in materials %}{{ m.pub(p, u) }}{% endfor %}</ul>
+</div></section>
+{% endblock %}

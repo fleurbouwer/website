@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block hero %}<section class="wrap page-hero"><h1>Join the lab</h1></section>{% endblock %}
+{% block main %}
+<section class="section"><div class="wrap two-col">
+<div class="main prose">
+{% for para in join.intro.strip().split('\n\n') %}<p>{{ para }}</p>{% endfor %}
+<h2 style="margin-top:12px">Open positions</h2>
+{% if join.open_positions %}<ul>{% for j in join.open_positions %}<li><a href="{{ j.url }}">{{ j.title }}</a>{% if j.deadline %}, apply by {{ j.deadline|month }}{% endif %}</li>{% endfor %}</ul>
+{% else %}<p>There are no open positions at the moment. Vacancies are announced here and in the news.</p>{% endif %}
+<h2 style="margin-top:12px">PhD candidates and postdocs</h2>
+{% for para in join.phd_postdoc.strip().split('\n\n') %}<p>{{ para }}</p>{% endfor %}
+<h2 style="margin-top:12px">Students</h2>
+<p>{{ join.students.strip() }}</p>
+<p class="note">{{ join['not'].strip() }}</p>
+<p><a class="btn btn-amber" href="mailto:{{ site.email }}">Email Fleur</a></p>
+</div>
+<div class="side prose">
+<h3>Funding schemes to look at</h3>
+<ul class="funding">{% for f in join.funding %}<li><span>{{ f.name }}<br><span class="muted" style="font-size:14px">{{ f.who }}</span></span></li>{% endfor %}</ul>
+<p class="muted" style="font-size:15px">Leiden University's research support staff can help with applications once we decide to apply together.</p>
+</div>
+</div></section>
+{% endblock %}

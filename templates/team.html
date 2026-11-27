@@ -1,5 +1,9 @@
 {% extends "base.html" %}{% import "macros.html" as m with context %}
-{% block hero %}<section class="wrap page-hero"><h1>Who we are</h1><p class="lead">We are part of the Cognitive Psychology Unit at Leiden University.</p></section>{% endblock %}
+{% block hero %}<section class="wrap page-hero"><h1>Who we are</h1><p class="lead">We are part of the Cognitive Psychology Unit at Leiden University.</p></section><section class="section white"><div class="wrap"><div class="join-band">
+<div><h2>Join the lab</h2><p>Positions are usually tied to funding. Have a strong idea and a fellowship in mind? Read how to get in touch.</p></div>
+<a class="btn btn-amber" href="{{ u('join/') }}">Join the lab</a>
+</div></div></section>
+{% endblock %}
 {% block main %}
 <section class="section"><div class="wrap two-col">
 <div class="team-photo"><img src="{{ u('static/img/fleur-portrait-800.jpg') }}" alt="Portrait of Fleur Bouwer" width="800" height="800"></div>
@@ -21,4 +25,8 @@
 </div>
 {% if team.students %}<h3 style="margin:40px 0 16px">Selected master students</h3><ul>{% for s in team.students %}<li>{{ s.name }} ({{ s.year }}): {{ s.thesis }}{% if s.note %}, {{ s.note }}{% endif %}</li>{% endfor %}</ul>{% endif %}
 </div></section>
+<section class="section white"><div class="wrap"><div class="join-band">
+<div><h2>Join the lab</h2><p>Positions are usually tied to funding. Have a strong idea and a fellowship in mind? Read how to get in touch.</p></div>
+<a class="btn btn-amber" href="{{ u('join/') }}">Join the lab</a>
+</div></div></section>
 {% endblock %}

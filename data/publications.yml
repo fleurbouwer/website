@@ -1,5 +1,6 @@
 # Publications, newest first within each year.
-# Fields: year, authors, title, venue, details (volume/pages), doi, links (label + url),
+# Fields: year, authors, title, venue, details (volume/pages), doi, links (label + url; a url on this site
+# starts without https, e.g. news/<slug>/). Links other than open-access preprints also appear on the Materials page.
 # type (article | chapter | review | book), projects (ids from projects.yml).
 # Fleur's name is set in bold automatically wherever "Bouwer, F" appears.
 
@@ -168,6 +169,8 @@
   venue: "PLOS ONE"
   details: "13(1), e0190322"
   doi: "10.1371/journal.pone.0190322"
+  links:
+    - {label: "Sound examples", url: "news/new-paper-on-complexity-in-rhythm-submitted-for-publication/"}
   type: article
   projects: [rhythm]
 
@@ -186,6 +189,8 @@
   venue: "Neuropsychologia"
   details: "85, 80–90"
   doi: "10.1016/j.neuropsychologia.2016.02.018"
+  links:
+    - {label: "Sound examples", url: "news/paper-accepted-for-publication-in-neuropsychologia/"}
   type: article
   projects: [rhythm]
 
@@ -195,6 +200,8 @@
   venue: "Frontiers in Psychology"
   details: "6, 1094"
   doi: "10.3389/fpsyg.2015.01094"
+  links:
+    - {label: "Sound example", url: "news/f-l-bouwer-h-honing-2015-temporal-attending-and-prediction-influence-the-perception-of-metrical-rhythm-evidence-from-reaction-times-and-erps/"}
   type: article
   projects: [rhythm]
 
@@ -204,6 +211,8 @@
   venue: "PLOS ONE"
   details: "9(5), e97467"
   doi: "10.1371/journal.pone.0097467"
+  links:
+    - {label: "Sound example", url: "news/bouwer-f-l-van-zuijen-t-l-honing-h-2014-beat-processing-is-pre-attentive-for-metrically-simple-rhythms-with-clear-accents-an-erp-study/"}
   type: article
   projects: [rhythm]
 
