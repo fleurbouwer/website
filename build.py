@@ -28,6 +28,7 @@ OUTREACH_KINDS = {"media", "outreach"}  # shown on the Media page, not the News 
 LINK_LABELS = {"paper": "Read the paper", "grant": "About the grant", "book": "Pre-order from the publisher",
                "talk": "More information", "lab": "More information", "music": "More information"}
 MEDIUM_LINK = {"video": "Watch the video", "audio": "Listen", "print": "Read the article", "event": "More information"}
+MEDIUM_LINK_NL = {"video": "Bekijk de video", "audio": "Luister", "print": "Lees het artikel", "event": "Meer informatie"}
 MEDIUMS = {"video": "Video", "audio": "Radio and podcasts", "print": "Print and online", "event": "Event"}
 KINDS_NL = {"talk": "Lezing", "music": "Muziek", "book": "Boek", "paper": "Artikel", "grant": "Beurs", "media": "Media", "outreach": "Publieksactiviteit", "lab": "Lab"}
 MONTHS_NL = ["januari", "februari", "maart", "april", "mei", "juni", "juli",
@@ -96,13 +97,14 @@ def main():
     everyone = [dict(p) for p in team["current"]] + [dict(p, alumnus=True) for p in team["alumni"]]
     for pr in projects:
         pr["pubs"] = [p for p in pubs if pr["id"] in p.get("projects", [])]
-        pr["news"] = [n for n in news if n.get("project") == pr["id"] and n["kind"] not in OUTREACH_KINDS]
+        pr["news"] = [n for n in news if pr["id"] in n.get("projects", []) and n["kind"] not in OUTREACH_KINDS]
         pr["people"] = [p for p in everyone if pr["id"] in p.get("projects", [])]
         pr["paragraphs"] = [x.strip() for x in pr["text"].strip().split("\n\n")]
         pr["funding"] = sorted(pr.get("funding", []), key=lambda f: re.findall(r"\d{4}", f["years"])[0], reverse=True)
 
     for n in news:
         n["dir"] = "media/" if n["kind"] in OUTREACH_KINDS else "news/"
+        n["filter"] = "media" if n["kind"] in OUTREACH_KINDS else n["kind"]
         story = n.get("body") or n.get("text") or ""
         n["paragraphs"] = [x.strip() for x in story.strip().split("\n\n") if x.strip()]
         if n.get("link") and not n.get("link_label"):
@@ -115,8 +117,8 @@ def main():
     watch = [n for n in watch if n.get("youtube") or n.get("audio")] + [n for n in watch if not (n.get("youtube") or n.get("audio"))]
     press = [n for n in media if n.get("medium") == "print"]
     events = [n for n in media if n.get("medium") == "event"]
-    news = [n for n in news if n["kind"] not in OUTREACH_KINDS]
-    news_kinds = {k: v for k, v in KINDS.items() if k not in OUTREACH_KINDS and any(n["kind"] == k for n in news)}
+    # the News page is the complete feed: research news and media items together
+    news_kinds = {k: v for k, v in KINDS.items() if k != "outreach" and any(n["filter"] == k for n in news)}
     pinned = [n for n in news if n.get("pinned")]
     news_by_year = []
     for n in [n for n in news if not n.get("pinned")]:
@@ -164,7 +166,7 @@ def main():
 
     common = dict(site=site, projects=projects, projects_by_id=projects_by_id, pubs=pubs, pubs_by_year=pubs_by_year,
                   news=news, pinned=pinned, latest=latest, news_by_year=news_by_year, team=team, outreach=outreach, tiles=tiles,
-                  media=media, watch=watch, press=press, events=events, news_kinds=news_kinds, mediums=MEDIUMS,
+                  media=media, watch=watch, medium_link_nl=MEDIUM_LINK_NL, press=press, events=events, news_kinds=news_kinds, mediums=MEDIUMS,
                   kinds=KINDS, kinds_nl=KINDS_NL)
 
     def render(template, path, **ctx):

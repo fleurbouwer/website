@@ -16,7 +16,7 @@
 <ul class="pubs">{% for p in pr.pubs %}{{ m.pub(p, u) }}{% endfor %}</ul>
 </div></section>{% endif %}
 {% if pr.news %}<section class="section"><div class="wrap">
-<div class="section-head"><h2>News</h2></div>
-<div class="news-grid">{% for n in pr.news %}{{ m.news_item(n, u, show_text=False) }}{% endfor %}</div>
+<div class="section-head"><h2>News</h2>{% if pr.news|length > 8 %}<a class="more" href="{{ u('news/') }}">All news</a>{% endif %}</div>
+<div class="news-grid">{% for n in pr.news[:8] %}{{ m.news_item(n, u, show_text=False) }}{% endfor %}</div>
 </div></section>{% endif %}
 {% endblock %}

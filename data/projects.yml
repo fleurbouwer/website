@@ -11,9 +11,9 @@
   short_nl: "Hoe ons brein de maat vindt, en waarom de een meer ritmegevoel heeft dan de ander."
   art: beat
   text: |
-    When we listen to music, our brain constantly predicts when the next sound will arrive. That lets us tap along, dance together and enjoy a good groove. We study how the brain makes these predictions: by locking on to a regular beat, or by learning a rhythmic pattern.
+    When we listen to music, our brain constantly predicts when the next sound will arrive. That lets us tap along, dance together and enjoy a good groove. We study how the brain makes these predictions: by locking on to a regular beat, or by learning a rhythmic pattern, and whether these are really two different mechanisms.
 
-    We found that people can pick up a beat without musical training and even without paying attention, and that predictions based on a beat and on a pattern look alike in behaviour but work differently in the brain. With colleagues we also studied beat perception in newborn babies and in monkeys, built computational models of rhythm, and measured rhythmic abilities online with the [Amsterdam Music Lab](https://www.amsterdammusiclab.nl).
+    We combine measures of brain activity with computational models. We ask what the brain rhythms that follow the beat actually reflect, how listeners store a rhythmic pattern in memory, and which models best capture our expectations in rhythm. We do this with colleagues around the world, and with the [Amsterdam Music Lab](https://www.amsterdammusiclab.nl) we measure rhythmic abilities online in large groups of people.
   funding:
     - {name: "Amsterdam Brain and Cognition (ABC) Talent Grant", years: "2017–2019"}
     - {name: "NWO Veni", years: "2021–2025"}
@@ -55,9 +55,9 @@
   short_nl: "Kan muziek het leven met dementie of Parkinson verbeteren?"
   art: wave
   text: |
-    Musical abilities often last long after other skills fade, and a rhythmic beat can help people with Parkinson's disease to walk. We study what music can do in care, and how it works.
+    Musical abilities often last long after other skills fade, and a rhythmic beat can help people with Parkinson's disease to walk. Music is used more and more in care, from singing in nursing homes to rhythm-based therapy.
 
-    In a nursing home in Amsterdam we compared singing sessions with conversation sessions that were the same in every other way. This pilot showed that much of what such activities offer may come from the shared attention and contact, and that a well-matched comparison is what lets us see what music adds on top. In people with Parkinson's disease we study how they predict rhythm, so that rhythm-based therapy can be tailored to each person.
+    We study what music adds to daily life in dementia, and how people with Parkinson's disease perceive and predict rhythm, so that music in care can be better tailored to each person. We work closely with care organisations, musicians and clinicians.
   funding:
     - {name: "NWO Veni", years: "2021–2025"}
     - {name: "UvA Psychology Impact Grant", years: "2023"}

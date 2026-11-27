@@ -18,10 +18,8 @@
 <section class="section white">
 <div class="wrap">
 <div class="section-head"><h2>Latest news</h2><a class="more" href="{{ u('news/') }}">All news</a></div>
-<div class="home-news">
-<div>{% for n in pinned %}{{ m.pinned_item(n, u) }}{% endfor %}</div>
-<div class="news compact">{% for n in latest[:3] %}{{ m.news_item(n, u, show_text=False) }}{% endfor %}</div>
-</div>
+{% for n in pinned %}{{ m.pinned_item(n, u, compact=True) }}{% endfor %}
+<div class="news-grid">{% for n in latest[:4] %}{{ m.news_item(n, u, show_text=False) }}{% endfor %}</div>
 </div>
 </section>
 <section class="section">

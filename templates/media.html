@@ -1,5 +1,5 @@
 {% extends "base.html" %}{% import "macros.html" as m with context %}
-{% block hero %}<section class="wrap page-hero"><h1>Media</h1><p class="lead">Videos, radio, games and a book: music science for everyone. Items marked NL are in Dutch.</p>
+{% block hero %}<section class="wrap page-hero"><h1>Media</h1><p class="lead">Videos, radio, games and a book: music science for everyone. Most of it is in Dutch.</p>
 <p style="display:flex;flex-wrap:wrap;gap:12px">{% for t in tiles if t.featured %}<a class="btn {{ 'btn-amber' if loop.first else 'btn-dark-line' }}" href="{{ t.link.url }}">{{ t.link.label }}</a>{% endfor %}</p></section>{% endblock %}
 {% block main %}
 <section class="section white" id="watch"><div class="wrap">

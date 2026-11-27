@@ -2,8 +2,9 @@
 {% block hero %}<section class="wrap page-hero"><h1>Who we are</h1><p class="lead">We are part of the Cognitive Psychology Unit at Leiden University.</p></section>{% endblock %}
 {% block main %}
 <section class="section"><div class="wrap two-col">
-<div class="side"><img src="{{ u('static/img/fleur-portrait-800.jpg') }}" alt="Portrait of Fleur Bouwer" width="800" height="800" style="border-radius:24px"></div>
+<div class="team-photo"><img src="{{ u('static/img/fleur-portrait-800.jpg') }}" alt="Portrait of Fleur Bouwer" width="800" height="800"></div>
 <div class="main prose"><h2>Fleur Bouwer</h2><p class="label">{{ site.tagline }}</p>{% for para in site.bio.strip().split('\n\n') %}<p>{{ para }}</p>{% endfor %}
+<p class="muted" style="font-size:15px">Curious what that sounded like? <a href="{{ u('news/finzi/') }}">Watch me play Finzi's Clarinet Concerto</a>, the one clarinet item on this site.</p>
 <p><a href="https://www.universiteitleiden.nl/en/staffmembers/fleur-bouwer">Leiden University profile</a></p></div>
 </div></section>
 <section class="section white"><div class="wrap">

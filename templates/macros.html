@@ -25,12 +25,16 @@
 
 {% macro news_item(n, u, show_text=True) -%}
 {% set page = u(n.dir ~ n.slug ~ '/') %}
-{% set rm = 'Lees meer' if n.lang == 'nl' else 'Read more' %}
-<article class="news-item" data-kind="{{ n.kind }}">
-<span class="label">{{ (kinds_nl if lang == 'nl' else kinds)[n.kind] }} · {{ n.date|month(lang) }}{% if n.lang == 'nl' and lang != 'nl' %}<span class="tag" lang="en" title="In Dutch">NL</span>{% endif %}</span>
-<h3{% if n.lang == 'nl' %} lang="nl"{% endif %}><a href="{{ page }}">{{ n.title }}</a></h3>
-{% if show_text %}<p{% if n.lang == 'nl' %} lang="nl"{% endif %}>{% if n.text %}{{ n.text|summary(180) }} {% endif %}<a class="rm" href="{{ page }}" aria-label="{{ rm }}: {{ n.title }}">{{ rm }}</a></p>
-{% if n.project or n.link %}<p class="chips">{% if n.link %}<a class="chip-out" href="{{ n.link }}">{{ n.link_label }}</a>{% endif %}{% if n.project %}<a href="{{ u('research/' ~ n.project ~ '/') }}">{{ projects_by_id[n.project].title }}</a>{% endif %}</p>{% endif %}{% endif %}
+{% set nl = lang == 'nl' and (n.lang == 'nl' or n.title_nl) %}
+{% set title = n.title_nl if lang == 'nl' and n.title_nl else n.title %}
+{% set text = n.text_nl if lang == 'nl' and n.text_nl else n.text %}
+{% set dutch = nl or n.lang == 'nl' %}
+{% set rm = 'Lees meer' if dutch else 'Read more' %}
+<article class="news-item" data-kind="{{ n.filter }}">
+<span class="label">{{ (kinds_nl if lang == 'nl' else kinds)[n.filter] }} · {{ n.date|month(lang) }}{% if n.lang == 'nl' and lang != 'nl' and n.filter != 'media' %}<span class="tag" lang="en" title="In Dutch">NL</span>{% endif %}</span>
+<h3{% if dutch %} lang="nl"{% endif %}><a href="{{ page }}">{{ title }}</a></h3>
+{% if show_text %}<p{% if dutch %} lang="nl"{% endif %}>{% if text %}{{ text|summary(180) }} {% endif %}<a class="rm" href="{{ page }}" aria-label="{{ rm }}: {{ title }}">{{ rm }}</a></p>
+{% if n.projects or n.link %}<p class="chips">{% if n.link %}<a class="chip-out" href="{{ n.link }}">{{ (n.link_label_nl or medium_link_nl.get(n.medium, 'Meer informatie')) if lang == 'nl' else n.link_label }}</a>{% endif %}{% for pid in n.projects or [] %}<a href="{{ u('research/' ~ pid ~ '/') }}">{{ projects_by_id[pid].title }}</a>{% endfor %}</p>{% endif %}{% endif %}
 </article>
 {%- endmacro %}
 
@@ -42,14 +46,16 @@
 {%- endmacro %}
 
 
-{% macro pinned_item(n, u) -%}
-<article class="pinned" data-kind="{{ n.kind }}">
+{% macro pinned_item(n, u, compact=False) -%}
+{% set title = n.title_nl if lang == 'nl' and n.title_nl else n.title %}
+{% set text = n.text_nl if lang == 'nl' and n.text_nl else n.text %}
+<article class="pinned{% if compact %} pinned-compact{% endif %}" data-kind="{{ n.filter }}">
 {% if n.kind == 'book' %}<img class="mini-cover-img" src="{{ u('static/img/' ~ outreach.book.cover) }}" alt="Cover of What Is Music For? by Fleur Bouwer" width="120" height="191">{% endif %}
 <div>
-<span class="label">{{ 'Uitgelicht' if lang == 'nl' else 'Coming soon' }} · {{ (kinds_nl if lang == 'nl' else kinds)[n.kind] }}</span>
-<h3><a href="{{ u(n.dir ~ n.slug ~ '/') }}" style="text-decoration:none">{{ n.title }}</a></h3>
-<p>{{ n.text }}</p>
-<p style="margin-top:16px;display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-amber" href="{{ u('book/') }}">{{ 'Over het boek' if lang == 'nl' else 'About the book' }}</a>{% if n.link %}<a class="btn" style="border:1px solid #F2EFE8" href="{{ n.link }}">{{ 'Bij de uitgever' if lang == 'nl' else 'Pre-order from the publisher' }}</a>{% endif %}</p>
+<span class="label">{{ 'Binnenkort' if lang == 'nl' else 'Coming soon' }} · {{ (kinds_nl if lang == 'nl' else kinds)[n.kind] }}</span>
+<h3><a href="{{ u(n.dir ~ n.slug ~ '/') }}" style="text-decoration:none">{{ title }}</a></h3>
+{% if not compact %}<p>{{ text }}</p>{% endif %}
+<p class="pinned-btns"><a class="btn btn-amber" href="{{ u('book/') }}">{{ 'Over het boek' if lang == 'nl' else 'About the book' }}</a>{% if n.link %}<a class="btn" style="border:1px solid #F2EFE8" href="{{ n.link }}">{{ 'Bij de uitgever' if lang == 'nl' else 'Pre-order' if compact else 'Pre-order from the publisher' }}</a>{% endif %}</p>
 </div>
 </article>
 {%- endmacro %}
@@ -72,7 +78,7 @@
 {% if n.youtube %}<a class="poster" href="{{ ext }}" data-yt="{{ n.youtube }}" aria-label="Play video: {{ n.title }}">{{ poster }}</a>
 {% else %}<a class="poster" href="{{ page }}" tabindex="-1" aria-hidden="true">{{ poster }}</a>{% endif %}
 <div class="mtile-body">
-<span class="label">{{ {'video': 'Video', 'audio': 'Radio', 'print': 'Article', 'event': 'Event'}[n.medium] }} · {{ n.date|month(lang) }}{% if n.lang == 'nl' and lang != 'nl' %}<span class="tag" lang="en" title="In Dutch">NL</span>{% endif %}</span>
+<span class="label">{{ {'video': 'Video', 'audio': 'Radio', 'print': 'Article', 'event': 'Event'}[n.medium] }} · {{ n.date|month(lang) }}</span>
 <h3><a href="{{ page }}">{{ n.title }}</a></h3>
 <p>{% if n.text %}{{ n.text|summary(120) }} {% endif %}<a class="rm" href="{{ page }}" aria-label="{{ 'Lees meer' if n.lang == 'nl' else 'Read more' }}: {{ n.title }}">{{ 'Lees meer' if n.lang == 'nl' else 'Read more' }}</a></p>
 {% if n.audio %}<audio controls preload="none" src="{{ u('static/news/' ~ n.audio) }}"></audio>{% endif %}
