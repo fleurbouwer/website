@@ -21,6 +21,36 @@
   slug: my-book-what-is-music-for-comes-out-in-march-2027
   title_nl: Mijn boek What Is Music For? verschijnt in maart 2027
   text_nl: Waarom houden we zo van muziek, terwijl het maar trillende lucht is? In dit korte boek voor iedereen leg ik uit wat de wetenschap weet over muziek en het brein, en ontkracht ik onderweg een paar mythes. Het boek is in het Engels en nu al te bestellen.
+- date: '2026-11-29'
+  kind: outreach
+  medium: event
+  outlet: De Muziekdag, TivoliVredenburg
+  title: Music and the brain at De Muziekdag
+  text: At De Muziekdag in TivoliVredenburg, Utrecht, the young winners of De Muziekwedstrijd (for children aged 4 to 12) took the big stage. I joined them to talk about what happens in your brain when you make music.
+  body: |-
+    At De Muziekdag in TivoliVredenburg, Utrecht, the young winners of De Muziekwedstrijd took the big stage. De Muziekwedstrijd is the online music competition of the Prinses Christina Concours for all children aged 4 to 12, whatever their level. I joined them to talk about what happens in your brain when you make music, with a brain model in hand.
+  link: https://www.christinaconcours.nl/
+  link_label: About the Prinses Christina Concours
+  image: 2026-muziekdag-tivolivredenburg.jpg
+  image_alt: Fleur Bouwer on stage at TivoliVredenburg, holding a brain model in front of a microphone
+  image_credit: Veerle Bastiaanssen
+  thumb: 2026-muziekdag-thumb.jpg
+  slug: music-and-the-brain-at-de-muziekdag
+  title_nl: Muziek en het brein op De Muziekdag
+  text_nl: Op De Muziekdag in TivoliVredenburg in Utrecht stonden de jonge winnaars van De Muziekwedstrijd (voor kinderen van 4 tot 12 jaar) op het grote podium. Ik vertelde daar over wat er in je brein gebeurt als je muziek maakt.
+- date: '2026-10-23'
+  kind: talk
+  title: 'Sound Music: The Science of Feeling, at Amsterdam Dance Event'
+  text: At ADE Pro I joined a panel on what happens in the brain and body when music moves us, and how much that depends on the space and the people around us, with Paul Dolan (London School of Economics) and Paul Oomen (The Works Research Institute).
+  body: |-
+    At the ADE Pro conference of Amsterdam Dance Event, I joined the panel Sound Music: The Science of Feeling in the Grand Library of the Rosewood Amsterdam. Together with behavioural scientist Paul Dolan (London School of Economics) and Paul Oomen (The Works Research Institute), and moderated by Carl Hayden Smith (The Museum of Consciousness), we talked about what happens in the brain and body when music moves us, how much that depends on the space and the people around us, and what the science of happiness says about the role of music in our lives.
+
+    The questions came from the people who make, programme and perform music for a living, which made for a lively conversation between science and the dance music world.
+  link: https://www.amsterdam-dance-event.nl/en/program/2026/sound-music-the-science-of-feeling/2830875/
+  link_label: About the session
+  slug: sound-music-the-science-of-feeling-at-amsterdam-dance-event
+  title_nl: 'Sound Music: The Science of Feeling, op Amsterdam Dance Event'
+  text_nl: Op ADE Pro sprak ik in een panel over wat er in je brein en lichaam gebeurt als muziek je raakt, en hoeveel dat afhangt van de ruimte en de mensen om je heen, samen met Paul Dolan (London School of Economics) en Paul Oomen (The Works Research Institute).
 - date: '2026'
   kind: paper
   title: 'New paper in Journal of Alzheimer’s Disease: singing versus conversation in dementia'

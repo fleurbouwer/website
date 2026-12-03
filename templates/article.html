@@ -2,7 +2,7 @@
 {% block hero %}<section class="wrap page-hero"><a class="label" style="color:var(--amber)" href="{{ u(n.dir) }}">{{ 'Media · ' ~ n.outlet if n.dir == 'media/' else 'News · ' ~ kinds[n.kind] }} · {{ n.date|month }}</a><h1 class="h1-article"{% if n.lang == 'nl' %} lang="nl"{% endif %}>{{ n.title }}</h1></section>{% endblock %}
 {% block main %}
 <section class="section"><div class="wrap"><article class="prose"{% if n.lang == 'nl' %} lang="nl"{% endif %}>
-{% if n.image %}<img src="{{ u('static/news/' ~ n.image) }}" alt="" style="border-radius:16px;max-height:520px;width:auto">{% endif %}
+{% if n.image %}<img src="{{ u('static/news/' ~ n.image) }}" alt="{{ n.image_alt or '' }}" style="border-radius:16px;max-height:520px;width:auto">{% if n.image_credit %}<p class="muted small-note" style="margin-top:4px">Photo: {{ n.image_credit }}</p>{% endif %}{% endif %}
 {% for para in n.paragraphs %}<p>{{ para }}</p>{% endfor %}
 {% if n.youtube %}<div class="mtile m-video"><a class="poster" href="https://www.youtube.com/watch?v={{ n.youtube }}" data-yt="{{ n.youtube }}" aria-label="Play video: {{ n.title }}"><span class="outlet">{{ n.outlet }}</span><span class="play-btn" aria-hidden="true"></span></a></div><p class="muted small-note" style="margin-top:0">The video plays from YouTube once you click it.</p>{% endif %}
 {% if n.vimeo %}<div class="mtile m-video"><a class="poster" href="https://vimeo.com/{{ n.vimeo }}" data-vimeo="{{ n.vimeo }}" aria-label="Play video: {{ n.title }}"><span class="outlet">{{ n.outlet or 'Vimeo' }}</span><span class="play-btn" aria-hidden="true"></span></a></div><p class="muted small-note" style="margin-top:0">The video plays from Vimeo once you click it.</p>{% endif %}
