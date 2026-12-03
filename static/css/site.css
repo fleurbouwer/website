@@ -283,3 +283,9 @@ h3{font-size:19px}
 .join-band{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;background:var(--paper);border-radius:16px;padding:22px 26px}
 .join-band p{max-width:640px;margin-top:6px;color:var(--muted)}
 .note{border-left:3px solid var(--amber);padding:8px 0 8px 14px;color:var(--muted);font-size:16px}
+
+/* small thumbnail on news cards */
+.news-item.has-thumb{display:block}
+.news-item.has-thumb>*{margin-bottom:4px}
+.news-item.has-thumb .label{display:block}
+.ni-thumb{float:right;width:56px;height:56px;object-fit:cover;border-radius:10px;margin:0 0 6px 12px}

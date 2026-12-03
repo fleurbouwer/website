@@ -30,7 +30,9 @@
 {% set text = n.text_nl if lang == 'nl' and n.text_nl else n.text %}
 {% set dutch = nl or n.lang == 'nl' %}
 {% set rm = 'Lees meer' if dutch else 'Read more' %}
-<article class="news-item" data-kind="{{ n.filter }}">
+{% set pic = n.thumb or n.image %}
+<article class="news-item{% if pic %} has-thumb{% endif %}" data-kind="{{ n.filter }}">
+{% if pic %}<img class="ni-thumb" src="{{ u('static/news/' ~ pic) }}" alt="" width="64" height="64" loading="lazy">{% endif %}
 <span class="label">{{ (kinds_nl if lang == 'nl' else kinds)[n.filter] }} · {{ n.date|month(lang) }}{% if n.lang == 'nl' and lang != 'nl' and n.filter != 'media' %}<span class="tag" lang="en" title="In Dutch">NL</span>{% endif %}</span>
 <h3{% if dutch %} lang="nl"{% endif %}><a href="{{ page }}">{{ title }}</a></h3>
 {% if show_text %}<p{% if dutch %} lang="nl"{% endif %}>{% if text %}{{ text|summary(180) }} {% endif %}<a class="rm" href="{{ page }}" aria-label="{{ rm }}: {{ title }}">{{ rm }}</a></p>
